@@ -1,6 +1,6 @@
 # Low Poly City Kit: 129 free CC0 low poly 3D models for city builders
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Low poly neighborhood built with the Low Poly City Kit: houses, modular roads, trees and vehicles](previews/capa.jpg)
 

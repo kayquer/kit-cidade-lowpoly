@@ -1,6 +1,6 @@
 # Kit Cidade Low Poly: 129 modelos 3D low poly grátis (CC0) para montar cidades
 
-**🇬🇧 [Read in English](README.md)** · 🇧🇷 Português
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Bairro low poly montado com o Kit Cidade Low Poly: casas, ruas modulares, árvores e veículos](previews/capa.jpg)
 
