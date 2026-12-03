@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/low-poly-city-kit)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/low-poly-city-kit)** (donación opcional)
 
 **Low Poly City Kit** (Kit Cidade Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **129 modelos 3D low poly en glTF/GLB** para construir ciudades en juegos y visualizaciones: casas, comercios, servicios públicos, agua y saneamiento, energía renovable, residuos y reciclaje, parques, calles y terreno modulares (piezas de 2 × 2), vehículos, mobiliario urbano, árboles nativos de Brasil (ipê amarillo, araucaria, palmera buriti) y orillas de río. Colores planos, sin texturas, hasta 1.500 triángulos por modelo.
 
