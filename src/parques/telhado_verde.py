@@ -12,7 +12,7 @@ def construir():
     L.caixa((4.0, 0.8, 0.02), (0, 1.6, 0.08), 'grama')
     piso = 0.08
 
-    bx, by, w, d, h = -0.1, 0.0, 3.2, 2.8, 1.75
+    bx, by, w, d, h = -0.1, 0.15, 3.2, 2.8, 1.75
     L.caixa((w, d, h), (bx, by, piso), 'creme', chanfro=0.04)
     frente, direita = by - d / 2, bx + w / 2
     for andar in range(3):
@@ -35,9 +35,9 @@ def construir():
     # Calha e cano descendo até a cisterna azul
     L.caixa((w + 0.1, 0.1, 0.08), (bx, frente - 0.06, tz + 0.02), 'metal')
     L.cano((direita + 0.08, frente - 0.06, tz + 0.04), (direita + 0.08, frente - 0.06, piso + 0.75), 0.04, 'metal', lados=6)
-    L.cano((direita + 0.08, frente - 0.06, piso + 0.75), (direita + 0.08, frente - 0.4, piso + 0.75), 0.04, 'metal', lados=6)
-    L.cilindro(0.3, 0.65, (direita + 0.08, frente - 0.45, piso), 'cano', lados=10, chanfro=0.02)
-    L.cilindro(0.31, 0.06, (direita + 0.08, frente - 0.45, piso + 0.65), 'telhado_azul', lados=10)
+    L.cano((direita + 0.08, frente - 0.06, piso + 0.75), (direita + 0.08, frente - 0.37, piso + 0.75), 0.04, 'metal', lados=6)
+    L.cilindro(0.3, 0.65, (direita + 0.08, frente - 0.42, piso), 'cano', lados=10, chanfro=0.02)
+    L.cilindro(0.31, 0.06, (direita + 0.08, frente - 0.42, piso + 0.65), 'telhado_azul', lados=10)
     # Floreiras na calçada
     for x in (-1.1, 0.3):
         L.caixa((0.6, 0.25, 0.15), (x, -1.75, piso), 'madeira')

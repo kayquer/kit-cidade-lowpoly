@@ -32,8 +32,8 @@ def construir():
     L.cilindro(0.14, 0.04, (bx + 0.05, by, piso + 0.22), 'metal_escuro', lados=8, rot=(0, 90, 0))
 
     # Cano que vem do poço (sai do chão) até a bomba
-    L.cano((bx - 0.12, by - 0.55, -0.05), (bx - 0.12, by - 0.55, piso + 0.27), 0.07)
-    L.cano((bx - 0.12, by - 0.55, piso + 0.27), (bx - 0.12, by - 0.05, piso + 0.27), 0.07)
+    L.cano((bx - 0.12, by - 0.47, 0.02), (bx - 0.12, by - 0.47, piso + 0.27), 0.07)
+    L.cano((bx - 0.12, by - 0.47, piso + 0.27), (bx - 0.12, by - 0.05, piso + 0.27), 0.07)
     # Recalque: da bomba sobe e entra na casa de máquinas
     L.cano((bx - 0.12, by + 0.1, piso + 0.27), (bx - 0.12, by + 0.1, piso + 0.62), 0.07)
     L.cano((bx - 0.12, by + 0.1, piso + 0.62), (cx + w / 2 - 0.02, by + 0.1, piso + 0.62), 0.07)
@@ -41,7 +41,7 @@ def construir():
     L.cilindro(0.12, 0.04, (bx - 0.12, by + 0.1, piso + 0.48), 'vermelho', lados=8, rot=(0, 90, 0))
     # Saída para a cidade: cano pela lateral direita, desce e some no chão
     L.cano((cx + w / 2, cy + 0.25, piso + 0.35), (0.9, cy + 0.25, piso + 0.35), 0.08)
-    L.cano((0.9, cy + 0.25, piso + 0.35), (0.9, cy + 0.25, -0.05), 0.08)
+    L.cano((0.9, cy + 0.25, piso + 0.35), (0.9, cy + 0.25, 0.02), 0.08)
     # Respiro no telhado
     L.cilindro(0.06, 0.25, (cx + 0.25, cy + 0.2, piso + h + 0.15), 'metal', lados=6)
 

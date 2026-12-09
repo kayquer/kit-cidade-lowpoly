@@ -74,6 +74,28 @@ PALETA = {
     'cana_seca': '#cdb95a',     # palha / cana madura
     'bagaco': '#dcc684',        # bagaço de cana
     'cavaco': '#c8955a',        # cavaco de madeira
+    # cores acrescentadas com os modelos de cidade do interior, agro e desgaste (dez/2026)
+    'tijolo': '#b8653f',        # tijolo de barro à mostra
+    'reboco': '#d8d0bf',        # reboco cru
+    'umidade': '#8f8b78',       # mancha de umidade
+    'madeira_gasta': '#9c8a6c', # tábua velha, acinzentada
+    'buraco': '#2c2a28',        # buraco no telhado (interior escuro)
+    'telha_escura': '#9e4a35',
+    'parede_pessego': '#f3c9a8',
+    'parede_azul_clara': '#bcd7e4',
+    'parede_verde_clara': '#d3e3b5',
+    'parede_rosa': '#efbcc4',
+    'tinta_salmao': '#ebb595',
+    'tinta_verde': '#b6d8a0',
+    'salmao': '#e9a184',        # fachada salmão dos prédios de cidade do interior
+    'verde_agua': '#8fd1c0',
+    'pastilha_verde_agua': '#6fcbb0',
+    'madeira_amarela': '#efd58c',
+    'madeira_amarela_sombra': '#d2b467',
+    'caixa_dagua_azul': '#2f86c9',  # caixa d'água de polietileno
+    'cobre': '#de8a4e',         # alambique de cobre
+    'agua_piscicultura': '#4fae8a', # água verde de viveiro de peixes
+    'agua_barrenta': '#a07c55', # água cheia de lama (pluma de sedimento)
 }
 
 _materiais = {}

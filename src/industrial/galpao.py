@@ -57,7 +57,7 @@ def construir():
     L.caixa((0.2, 0.2, 0.02), (ex, ey + 0.1, piso + 0.42), 'escuro')                   # teto de proteção
     L.caixa((0.18, 0.04, 0.36), (ex, ey - 0.18, piso + 0.04), 'metal_escuro')           # torre do garfo
     for gx2 in (-0.05, 0.05):
-        L.caixa((0.03, 0.2, 0.015), (ex + gx2, ey - 0.3, piso + 0.06), 'metal_escuro')
+        L.caixa((0.03, 0.14, 0.015), (ex + gx2, ey - 0.27, piso + 0.06), 'metal_escuro')
 
 
 L.principal(__file__, construir)

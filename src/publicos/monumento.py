@@ -13,7 +13,7 @@ def construir():
     L.anel(1.75, 1.6, 0.07, (0, 0, 0.08), 'pedra', lados=16)
     piso = 0.14
     # Caminho até a frente
-    L.caixa((0.7, 0.6, 0.06), (0, -1.75, 0.08), 'piso')
+    L.caixa((0.7, 0.55, 0.06), (0, -1.72, 0.08), 'piso')
 
     # Chafariz em volta do monumento
     L.tanque_redondo(1.05, 0.22, (0, 0, piso), 'agua', 'pedra', lados=14, borda=0.12, nivel=0.06)

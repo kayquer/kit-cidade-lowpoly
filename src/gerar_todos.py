@@ -4,7 +4,9 @@ Regera os modelos do kit numa única execução do Blender (cada src/<cat>/<id>.
     blender -b --factory-startup --python src/gerar_todos.py                 # todas as categorias
     blender -b --factory-startup --python src/gerar_todos.py -- agua ruas    # só estas
 
-No fim imprime a tabela categoria/id → triângulos/KB e grava models/catalogo.json (lido pelo README e pela vitrine).
+No fim imprime a tabela categoria/id → triângulos/KB e grava models/catalogo.json (lido pelo README e pela vitrine),
+acrescentando cnae, padrao e conservacao de tools/metadados.json e o setor da economia (derivado da CNAE).
+Modelos cujo script não existe mais saem do catálogo.
 """
 import glob
 import importlib.util
@@ -40,6 +42,28 @@ for cat in categorias:
         doc = (modulo.__doc__ or '').strip().replace('\n', ' ')
         catalogo[f'{cat}/{nome}'] = {'categoria': cat, 'id': nome, 'tris': tris,
                                      'kb': round(os.path.getsize(glb) / 1024, 1), 'descricao': doc}
+
+# Remove do catálogo modelos cujo script não existe mais (peça apagada ou movida de categoria)
+for chave in [k for k in catalogo if not os.path.exists(os.path.join(SRC, k + '.py'))]:
+    del catalogo[chave]
+
+
+def setor(cnae):
+    """Setor da economia pela divisão da CNAE 2.0: 01-09 primário, 10-43 secundário, 45-99 terciário."""
+    if not cnae:
+        return None
+    divisao = int(cnae[:2])
+    return 'primario' if divisao <= 9 else 'secundario' if divisao <= 43 else 'terciario'
+
+
+# Metadados mantidos à mão em tools/metadados.json (cnae, padrao, conservacao); setor sai da CNAE
+METADADOS = os.path.join(RAIZ, 'tools', 'metadados.json')
+meta = json.load(open(METADADOS, encoding='utf-8')) if os.path.exists(METADADOS) else {}
+for chave, m in catalogo.items():
+    extra = meta.get(chave, {})
+    for campo in ('cnae', 'padrao', 'conservacao'):
+        m[campo] = extra.get(campo)
+    m['setor'] = setor(m['cnae'])
 
 catalogo = dict(sorted(catalogo.items()))
 with open(CATALOGO, 'w', encoding='utf-8', newline='\n') as f:

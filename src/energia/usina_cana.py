@@ -7,6 +7,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import lib as L  # noqa: E402
+import _montes as M  # noqa: E402
 
 PISO = 0.08
 
@@ -62,7 +63,7 @@ def construir():
     L.janelas('direita', mx + w / 2, PISO + 0.65, my - 0.5, my + 0.5, 3, 0.24, 0.22)
 
     # 4) Monte de bagaço e caldeira com chaminé alta
-    L.esfera(0.6, (0.25, 0.55, PISO - 0.08), 'bagaco', escala=(0.95, 0.9, 0.62), sub=1)
+    M.monte(0.58, 0.54, 0.32, (0.25, 0.55, PISO), 'bagaco', lados=7, semente=3)
     L.caixa((0.22, 0.8, 0.05), (0.6, 1.05, PISO + 0.35), 'metal_escuro', rot=(25, 0, -45))  # esteira de bagaço
     cx, cy = 1.15, 1.75
     L.caixa((1.1, 1.1, 1.35), (cx, cy, PISO), 'concreto', chanfro=0.03)

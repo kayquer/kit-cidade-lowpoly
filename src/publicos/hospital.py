@@ -61,7 +61,7 @@ def construir():
     L.caixa((0.4, 0.4, 0.3), (bx - 0.95, by + 0.6, tz), 'concreto', chanfro=0.02)
     L.caixa((0.3, 0.5, 0.2), (bx - 0.95, by - 0.3, tz), 'metal', chanfro=0.02)
     # Árvores no jardim lateral
-    L.arvore((-1.6, 1.85, piso), 0.9, 'verde')
+    L.arvore((-1.6, 1.68, piso), 0.9, 'verde')
     L.arbusto((-1.75, 0.0, piso), 0.16, 'verde_escuro')
 
 

@@ -38,7 +38,7 @@ def construir():
     L.caixa((0.02, 0.02, 0.08), (0.45, 1.2 - 0.51, piso + 0.82), 'escuro')
 
     # Quadra coberta (frente direita): piso verde com linhas, pilares e cobertura em arco
-    qx, qy, qw, qd = 0.85, -0.55, 1.9, 1.7
+    qx, qy, qw, qd = 0.83, -0.55, 1.84, 1.7
     L.caixa((qw, qd, 0.03), (qx, qy, piso), 'telhado_verde')
     L.caixa((qw - 0.2, 0.025, 0.005), (qx, qy, piso + 0.03), 'parede')                     # linha do meio
     L.anel(0.22, 0.2, 0.005, (qx, qy, piso + 0.03), 'parede', lados=10)                    # círculo central
@@ -62,7 +62,7 @@ def construir():
     L.prisma(arco + interno, qd + 0.1, (qx, qy, piso + 0.75), 'telhado_azul', eixo='Y')
     # Arquibancada de concreto no lado de fora da quadra (direita)
     for i in range(2):
-        L.caixa((0.14, 1.2, 0.08 * (i + 1)), (qx + qw / 2 - 0.2 + i * 0.14 + 0.25, qy, piso), 'concreto')
+        L.caixa((0.12, 1.2, 0.08 * (i + 1)), (qx + qw / 2 + 0.07 + i * 0.12, qy, piso), 'concreto')
 
     # Pátio: bancos, árvore e mastro com bandeira
     for bx in (-0.35, -0.0):

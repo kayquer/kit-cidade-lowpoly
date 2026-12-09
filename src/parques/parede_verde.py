@@ -10,7 +10,7 @@ import lib as L  # noqa: E402
 def construir():
     L.caixa((2.0, 2.0, 0.08), (0, 0, 0), 'piso', chanfro=0.02)
     piso = 0.08
-    bx, by, w, d, h = 0.05, 0.15, 1.5, 1.4, 2.0
+    bx, by, w, d, h = -0.1, 0.15, 1.5, 1.4, 2.0
     L.caixa((w, d, h), (bx, by, piso), 'parede', chanfro=0.03)
     L.caixa((w + 0.06, d + 0.06, 0.08), (bx, by, piso + h), 'concreto')
     frente, direita = by - d / 2, bx + w / 2
@@ -43,8 +43,8 @@ def construir():
     L.placa(0.3, 0.2, (bx + 0.3, frente, piso + 0.3), 'vidro', 'frente')
     L.caixa((0.5, 0.2, 0.14), (bx + 0.35, frente - 0.3, piso), 'madeira')
     L.arbusto((bx + 0.35, frente - 0.3, piso + 0.14), 0.12, 'verde')
-    L.caixa((0.2, 0.6, 0.14), (direita + 0.3, by - 0.1, piso), 'madeira')
-    L.arbusto((direita + 0.3, by - 0.1, piso + 0.14), 0.12, 'folha')
+    L.caixa((0.2, 0.6, 0.14), (direita + 0.22, by - 0.1, piso), 'madeira')
+    L.arbusto((direita + 0.22, by - 0.1, piso + 0.14), 0.12, 'folha')
 
 
 L.principal(__file__, construir)

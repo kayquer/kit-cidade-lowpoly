@@ -6,6 +6,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import lib as L  # noqa: E402
+import _montes as M  # noqa: E402
 
 PISO = 0.08
 
@@ -25,7 +26,7 @@ def construir():
 
     # 1) Pátio de combustível: monte de cavaco e toras empilhadas (frente à esquerda)
     L.caixa((1.7, 1.5, 0.02), (-1.0, -1.1, PISO), 'terra')
-    L.esfera(0.62, (-1.2, -0.85, PISO - 0.05), 'cavaco', escala=(1.0, 0.9, 0.62), sub=1)
+    M.monte(0.62, 0.56, 0.36, (-1.2, -0.85, PISO), 'cavaco', semente=5)
     for k, (dz, dx) in enumerate(((0.0, 0.0), (0.0, 0.2), (0.0, 0.4), (0.17, 0.1), (0.17, 0.3))):
         y = -1.55
         L.cilindro(0.09, 0.85, (-1.55 + dx + 0.1, y - 0.42, PISO + 0.11 + dz), 'madeira',

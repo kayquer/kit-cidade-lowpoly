@@ -41,7 +41,7 @@ def construir():
 
     # 4) Saída de água limpa (turquesa) pela direita, de volta ao rio
     L.cano((dx + 0.7, dy + 0.35, piso + 0.18), (2.0, dy + 0.35, piso + 0.18), 0.08, 'cano', lados=8)
-    L.caixa((0.18, 0.3, 0.06), (1.95, dy + 0.35, piso), 'agua')
+    L.caixa((0.18, 0.3, 0.06), (1.9, dy + 0.35, piso), 'agua')
 
     # 5) Leitos de secagem do lodo (terra escura) no fundo à esquerda
     for i in range(3):

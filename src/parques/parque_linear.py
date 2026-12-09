@@ -12,15 +12,18 @@ def construir():
     L.caixa((6.0, 6.0, 0.1), (0, 0, 0), 'grama', chanfro=0.02)
     z = 0.1
     # Córrego em ziguezague suave (trechos inclinados), com margens de pedra/areia
-    trechos = ((-2.4, -1.6, -1.0, -0.9), (-1.0, -0.9, 0.6, -0.3), (0.6, -0.3, 2.0, 0.8), (2.0, 0.8, 3.0, 1.0))
+    trechos = ((-2.4, -1.6, -1.0, -0.9), (-1.0, -0.9, 0.6, -0.3), (0.6, -0.3, 2.0, 0.8))
     for (x0, y0, x1, y1) in trechos:
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         comp = math.hypot(x1 - x0, y1 - y0) + 0.35
         ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
         L.caixa((comp, 1.15, 0.02), (cx, cy, z), 'areia', rot=(0, 0, ang))
         L.caixa((comp, 0.75, 0.04), (cx, cy, z), 'agua', rot=(0, 0, ang))
-    L.caixa((0.6, 1.15, 0.02), (-2.75, -1.6, z), 'areia')
+    # Pontas retas: o córrego entra e sai exatamente na borda do lote (encaixa no vizinho)
+    L.caixa((0.6, 1.15, 0.02), (-2.7, -1.6, z), 'areia')
     L.caixa((0.7, 0.75, 0.04), (-2.65, -1.6, z), 'agua')
+    L.caixa((1.1, 1.15, 0.02), (2.45, 0.8, z), 'areia')
+    L.caixa((1.1, 0.75, 0.04), (2.45, 0.8, z), 'agua')
 
     # Ciclovia (vermelha) e calçada correndo ao longo do parque
     L.caixa((6.0, 0.45, 0.03), (0, 2.2, z), 'telhado_vermelho')

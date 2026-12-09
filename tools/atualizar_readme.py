@@ -19,24 +19,38 @@ CATEGORIAS = [
     ('residencial', 'Residencial', 'Residential'),
     ('comercial', 'Comércio', 'Commercial'),
     ('publicos', 'Serviços públicos', 'Public services'),
+    ('lazer', 'Lazer e esporte', 'Leisure and sports'),
+    ('transporte', 'Transporte', 'Transport'),
     ('industrial', 'Indústria', 'Industry'),
+    ('agro', 'Agro e extração', 'Farming and extraction'),
     ('agua', 'Água e saneamento', 'Water and sanitation'),
-    ('energia', 'Energia', 'Energy'),
+    ('energia', 'Energia e telecomunicações', 'Energy and telecom'),
     ('residuos', 'Resíduos', 'Waste and recycling'),
     ('parques', 'Parques', 'Parks'),
     ('ruas', 'Ruas (peças modulares 2 × 2)', 'Roads (modular 2 × 2 tiles)'),
     ('terreno', 'Terreno (peças modulares 2 × 2)', 'Terrain (modular 2 × 2 tiles)'),
+    ('anexos', 'Anexos de lote', 'Lot extras'),
     ('veiculos', 'Veículos', 'Vehicles'),
     ('mobiliario', 'Mobiliário urbano', 'Street furniture'),
     ('vegetacao', 'Vegetação', 'Vegetation'),
     ('beira_rio', 'Beira-rio', 'Riverside'),
 ]
 
+# Rótulos da coluna de dados (CNAE, padrão construtivo, estado de conservação), em tools/metadados.json
+PADRAO = {'en': {'economico': 'economy', 'simples': 'basic', 'medio': 'mid-range', 'medio_alto': 'upper-mid',
+                 'alto': 'high-end'},
+          'pt': {'economico': 'econômico', 'simples': 'simples', 'medio': 'médio', 'medio_alto': 'médio-alto',
+                 'alto': 'alto'}}
+CONSERVACAO = {'en': {'regular': 'worn', 'precario': 'run-down'},
+               'pt': {'regular': 'regular', 'precario': 'precário'}}
+
 TEXTOS = {
     'en': {'arquivo': 'README.md', 'total': '**{n} models** in {c} categories.',
-           'cabecalho': ['| | Model | Description | Tris |', '|---|---|---|---:|'], 'img': 'Low poly {en} 3D models'},
+           'cabecalho': ['| | Model | Description | Data | Tris |', '|---|---|---|---|---:|'], 'img': 'Low poly {en} 3D models',
+           'padrao': '{p} standard', 'conservacao': 'condition: {c}'},
     'pt': {'arquivo': 'README.pt-BR.md', 'total': '**{n} modelos** em {c} categorias.',
-           'cabecalho': ['| | Modelo | Descrição | Tris |', '|---|---|---|---:|'], 'img': 'Modelos 3D low poly: {pt}'},
+           'cabecalho': ['| | Modelo | Descrição | Dados | Tris |', '|---|---|---|---|---:|'], 'img': 'Modelos 3D low poly: {pt}',
+           'padrao': 'padrão {p}', 'conservacao': 'conservação: {c}'},
 }
 
 
@@ -83,7 +97,14 @@ def main():
                 mini = f'previews/{cat}/{m["id"]}.jpg'
                 img = (f'<img src="{mini}" width="120" alt="{desc.replace(chr(34), "")}">'
                        if os.path.exists(os.path.join(RAIZ, mini)) else '')
-                linhas.append(f'| {img} | [`{m["id"]}`](models/{chave}.glb) | {desc} | {m["tris"]} |')
+                dados = []
+                if m.get('cnae'):
+                    dados.append(f'CNAE {m["cnae"]}')
+                if m.get('padrao'):
+                    dados.append(t['padrao'].format(p=PADRAO[lingua][m['padrao']]))
+                if m.get('conservacao'):
+                    dados.append(t['conservacao'].format(c=CONSERVACAO[lingua][m['conservacao']]))
+                linhas.append(f'| {img} | [`{m["id"]}`](models/{chave}.glb) | {desc} | {" · ".join(dados)} | {m["tris"]} |')
             linhas.append('')
         substituir(os.path.join(RAIZ, t['arquivo']), linhas)
 
