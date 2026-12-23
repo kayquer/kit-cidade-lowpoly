@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cidade BR · Laboratório 3D</title>
+<link rel="stylesheet" href="/kit-cidade-lowpoly/lab/style.css">
+<script type="importmap">{"imports":{"three":"/kit-cidade-lowpoly/three/build/three.module.js","three/addons/":"/kit-cidade-lowpoly/three/examples/jsm/"}}</script>
+<header><strong>▦ Cidade BR</strong> <a href="/kit-cidade-lowpoly/lab/cidade.html">Montar cidade</a> <a href="https://github.com/kayquer/kit-cidade-lowpoly">GitHub ↗</a></header>
+<main>
+<aside>
+<input id="q" type="search" placeholder="Buscar modelo ou CNAE" aria-label="Buscar modelo ou CNAE">
+<select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+<p><label><input type="checkbox" id="moving"> Só animados</label> <output id="count"></output></p>
+<nav aria-label="Modelos"></nav>
+</aside>
+<section>
+<div id="stage"><span role="status">Carregando…</span></div>
+<div class="bar">
+<label>Hora <output id="time"></output> <input type="range" min="6" max="20" id="hour"></label>
+<label><input type="checkbox" id="rain"> Chuva</label>
+<label><input type="checkbox" id="play"> Animar</label>
+<button id="reset">Recentrar</button><button id="share">Copiar link</button>
+</div>
+<article>
+<small></small><h1></h1><div id="facts"></div>
+<div class="bar"><a id="original" download>Baixar GLB</a><a id="animated" download hidden>GLB animado</a></div>
+<p id="description"></p>
+</article>
+</section>
+</main>
+<script type="module" src="/kit-cidade-lowpoly/lab/app.js"></script>
+</html>
+

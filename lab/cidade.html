@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montar cidade · Cidade BR</title>
+<link rel="stylesheet" href="/kit-cidade-lowpoly/lab/style.css">
+<script type="importmap">{"imports":{"three":"/kit-cidade-lowpoly/three/build/three.module.js","three/addons/":"/kit-cidade-lowpoly/three/examples/jsm/"}}</script>
+<style>
+main{height:calc(100dvh - 62px)}
+#stage{height:100%;min-height:0}
+#tools{position:absolute;bottom:10px;left:3%;width:94%;border-radius:14px;gap:8px;padding:10px;background:#ffffffed}
+#tools button{padding:5px 9px}
+#tools input[type=range]{width:94px}
+aside p{margin:8px 0;font-size:14px}
+#hint{position:absolute;left:12px;top:12px;background:#fff;padding:6px 12px;border-radius:12px;pointer-events:none}
+@media(max-width:760px){#stage{order:-1;flex:1}aside{height:29dvh;padding:6px}aside p{display:none}nav{display:flex}nav button{min-width:120px;display:block;font-size:12px}#tools{font-size:12px;padding:5px}}
+</style>
+<header><strong>▦ Cidade BR</strong> Montador <a href="/kit-cidade-lowpoly/">Catálogo 3D</a></header>
+<main>
+<aside>
+<b>Escolha uma peça</b>
+<p>Toque em um lote para substituir a peça. Arraste para orbitar. A via circular é fixa.</p>
+<nav aria-label="Peças"></nav>
+</aside>
+<div id="stage">
+<output id="hint">Carregando o bairro…</output>
+<div id="tools" class="bar">
+<button id="copy">Copiar bairro</button>
+<button id="save">Salvar cópia local</button>
+<button id="walk">Passear</button>
+<button id="pause" hidden>Pausar</button>
+<button id="export">Baixar GLB</button>
+<button id="rotate">Girar ↻</button>
+<button id="undo" disabled>Desfazer</button>
+<label><input id="traffic" type="checkbox" checked>Trânsito</label>
+<label><input id="people" type="checkbox" checked>Pedestres</label>
+<label><input id="cycle" type="checkbox">Ciclo</label>
+<label><output id="time"></output><input type="range" aria-label="Hora" id="hour" max="23" value="14"></label>
+</div>
+</div>
+</main>
+<script type="module" src="/kit-cidade-lowpoly/lab/cidade.js"></script>
+</html>

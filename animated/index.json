@@ -1,0 +1,21 @@
+[
+  "agro/granja_aves",
+  "agro/piscicultura",
+  "agua/barragem_subterranea",
+  "agua/centro_controle_perdas",
+  "agua/ete",
+  "agua/usina_dessalinizacao",
+  "agua/usina_reuso_agua",
+  "energia/biodigestor",
+  "energia/parque_eolico",
+  "energia/usina_biomassa",
+  "energia/usina_cana",
+  "energia/usina_mare",
+  "industrial/canteiro_obras_grande",
+  "lazer/parque_diversoes",
+  "parques/ecoparque",
+  "residuos/cooperativa_reciclagem",
+  "residuos/ferro_velho",
+  "residuos/lixao",
+  "residuos/patio_compostagem"
+]
