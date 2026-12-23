@@ -1,5 +1,7 @@
 # Low Poly City Kit (Kit Cidade Low Poly)
 
+Online: https://kayquer.github.io/kit-cidade-lowpoly/ and https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html. Local Three.js viewer in lab/. animated/index.json lists 19 variants with rotation clips in animated/<category>/<id>.glb. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
 > Free, public domain (CC0 1.0) pack of 207 low poly 3D models in glTF/GLB for building cities in games and
 > visualizations: houses in five building standards (plus worn and run-down variants), shops, public services,
 > leisure and sports, transport (bus and train stations, airport, railway tiles), industry and construction sites,

@@ -2,6 +2,8 @@
 
 🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
+[3D lab](https://kayquer.github.io/kit-cidade-lowpoly/) · [Build a neighborhood](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) · [19 animated GLBs](animated/) — Explore 207 models in Portuguese, search by CNAE and adjust light and rain. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
 ![Low poly neighborhood built with the Low Poly City Kit: houses, modular roads, trees and vehicles](previews/capa.jpg)
 
 https://github.com/user-attachments/assets/9e1bd911-9ffb-4aa4-b0b1-4a5edbcdbd48

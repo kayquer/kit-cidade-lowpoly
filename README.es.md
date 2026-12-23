@@ -2,6 +2,8 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
+[Laboratorio 3D](https://kayquer.github.io/kit-cidade-lowpoly/) · [Construir un barrio](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) · [19 GLB animados](animated/) — Explora 207 modelos en portugués, busca por CNAE y ajusta la luz y la lluvia. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
 **[Descarga gratuita](https://kkyqr.itch.io/low-poly-city-kit)** (donación opcional)
 
 **Low Poly City Kit** (Kit Cidade Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **207 modelos 3D low poly en glTF/GLB** para construir ciudades en juegos y visualizaciones: casas en cinco estándares constructivos (y versiones desgastadas y precarias), comercios, servicios públicos, ocio y deporte, transporte, industria, agro y extracción, agua y saneamiento, energía renovable, residuos y reciclaje, parques, calles y terreno modulares (piezas de 2 × 2), vehículos, mobiliario urbano, árboles nativos de Brasil (ipê amarillo, araucaria, palmera buriti) y orillas de río. Colores planos, sin texturas, hasta 1.500 triángulos por modelo.

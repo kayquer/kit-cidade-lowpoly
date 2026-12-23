@@ -2,6 +2,8 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
+[Laboratório 3D](https://kayquer.github.io/kit-cidade-lowpoly/) · [Montar cidade](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) · [19 GLBs animados](animated/) — Explore os 207 modelos, busque por CNAE e ajuste a luz e a chuva. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
 ![Bairro low poly montado com o Kit Cidade Low Poly: casas, ruas modulares, árvores e veículos](previews/capa.jpg)
 
 https://github.com/user-attachments/assets/9e1bd911-9ffb-4aa4-b0b1-4a5edbcdbd48
