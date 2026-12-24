@@ -1,6 +1,6 @@
 # Low Poly City Kit (Kit Cidade Low Poly)
 
-Online: https://kayquer.github.io/kit-cidade-lowpoly/ and https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html. Local Three.js viewer in lab/. animated/index.json lists 19 variants with rotation clips in animated/<category>/<id>.glb. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+Online: https://kayquer.github.io/kit-cidade-lowpoly/ and https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html. Local Three.js viewer in lab/. Each of the 207 models has detail and PBR variants in variants/{detail,pbr}/. See variants/index.json for counts and motion types. The 173 animated low poly files are in variants/motion/. Original mechanical clips remain in animated/. Across the three styles, 142 models feature wind, six contain moving conveyors and three feature cloth flags. Each style includes 71 animated water surfaces across 44 models. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
 
 > Free, public domain (CC0 1.0) pack of 207 low poly 3D models in glTF/GLB for building cities in games and
 > visualizations: houses in five building standards (plus worn and run-down variants), shops, public services,

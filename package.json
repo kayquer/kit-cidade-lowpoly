@@ -5,7 +5,7 @@
   "engines": { "node": ">=22.8" },
   "scripts": {
     "start": "node lab/server.js",
-    "test": "node tests/catalog.js",
+    "test": "node tests/catalog.js && node tests/variants.js && node tests/planner.js",
     "test:browser": "node tests/browser.js"
   },
   "dependencies": { "three": "0.187.0" },

@@ -2,7 +2,9 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-[Laboratorio 3D](https://kayquer.github.io/kit-cidade-lowpoly/) · [Construir un barrio](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) · [19 GLB animados](animated/) — Explora 207 modelos en portugués, busca por CNAE y ajusta la luz y la lluvia. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+[Laboratorio 3D](https://kayquer.github.io/kit-cidade-lowpoly/) · [Construir un barrio](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) — Explora 207 modelos en portugués, busca por CNAE y ajusta la luz y la lluvia. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
+Los 207 originales también tienen versiones [detalladas](variants/detail/) y [con texturas PBR](variants/pbr/), que mantienen las proporciones estilizadas. Los límites de tamaño y triángulos se aplican a los originales en `models/`. Hay [173 modelos animados](variants/motion/) en los tres estilos, con cintas transportadoras, banderas y vegetación al viento. Las ondas animan 71 superficies de agua en 44 modelos por estilo.
 
 **[Descarga gratuita](https://kkyqr.itch.io/low-poly-city-kit)** (donación opcional)
 

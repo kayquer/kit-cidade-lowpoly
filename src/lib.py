@@ -499,6 +499,8 @@ def _aplicar_e_juntar():
             ob.matrix_world = Matrix.Identity(4)
             estaticos.append(ob)
 
+    if not estaticos:
+        return finais
     corpo = estaticos[0]
     if len(estaticos) > 1:
         with bpy.context.temp_override(active_object=corpo, selected_editable_objects=estaticos,

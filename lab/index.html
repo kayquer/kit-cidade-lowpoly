@@ -10,12 +10,19 @@
 <aside>
 <input id="q" type="search" placeholder="Buscar modelo ou CNAE" aria-label="Buscar modelo ou CNAE">
 <select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+<select id="kind" aria-label="Movimento"><option value="">Todos os movimentos</option></select>
 <p><label><input type="checkbox" id="moving"> Só animados</label> <output id="count"></output></p>
 <nav aria-label="Modelos"></nav>
 </aside>
 <section>
-<div id="stage"><span role="status">Carregando…</span></div>
+<div id="stage"><span role="status">Carregando…</span>
+<div id="comparison" hidden>
+<b>Low poly</b><b id="right"></b>
+<input type="range" id="split" aria-label="Divisão da comparação" min="0" max="100" value="50">
+</div></div>
 <div class="bar">
+<select id="style" aria-label="Estilo"><option value="low">Low poly</option><option value="detail">Detalhado</option><option value="pbr">Realista (PBR)</option></select>
+<label><input id="compare" type="checkbox"> Comparar</label>
 <label>Hora <output id="time"></output> <input type="range" min="6" max="20" id="hour"></label>
 <label><input type="checkbox" id="rain"> Chuva</label>
 <label><input type="checkbox" id="play"> Animar</label>
@@ -24,7 +31,7 @@
 <article>
 <small></small><h1></h1><div id="facts"></div>
 <div class="bar"><a id="original" download>Baixar GLB</a><a id="animated" download hidden>GLB animado</a></div>
-<p id="description"></p>
+<p id="effects"></p><p id="description"></p>
 </article>
 </section>
 </main>

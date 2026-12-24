@@ -2,7 +2,9 @@
 
 🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
-[3D lab](https://kayquer.github.io/kit-cidade-lowpoly/) · [Build a neighborhood](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) · [19 animated GLBs](animated/) — Explore 207 models in Portuguese, search by CNAE and adjust light and rain. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+[3D lab](https://kayquer.github.io/kit-cidade-lowpoly/) · [Build a neighborhood](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) — Explore 207 models in Portuguese, search by CNAE and adjust light and rain. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
+
+All 207 low poly originals also have [detailed](variants/detail/) and [textured PBR](variants/pbr/) versions with stylized proportions. The original triangle and size limits apply to `models/` only. [173 models have animation clips](variants/motion/) in all three styles, including moving conveyors, flags and vegetation in the wind. Waves animate 71 water surfaces across 44 models in each style.
 
 ![Low poly neighborhood built with the Low Poly City Kit: houses, modular roads, trees and vehicles](previews/capa.jpg)
 

@@ -36,3 +36,11 @@ header{font-size:12px}
 article{padding:14px}
 #description{max-height:95px;overflow:auto}
 }
+
+.bar select{margin:0}
+#comparison{position:absolute;inset:0;pointer-events:none}
+#comparison::after{content:'';position:absolute;left:var(--split,50%);top:0;bottom:34px;border-left:2px solid #ffffffca}
+#comparison b{position:absolute;top:14px;left:14px;border-radius:8px;background:#163e39e6;color:white;padding:5px 12px;font-size:13px}
+#comparison #right{left:auto;right:14px}
+#split{pointer-events:auto;position:absolute;bottom:10px;left:0;width:100%;margin:0;cursor:ew-resize}
+#effects button{padding:5px 10px;margin:2px;font-size:14px}

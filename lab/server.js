@@ -8,7 +8,7 @@ export const server = createServer(async (req,res) => {
     const path = new URL(req.url,'http://localhost').pathname
     const file = path === '/' ? '/lab/index.html' : path
     const type = mime[file.split('.').pop()]
-    if (!type || !/^\/(lab|models|animated|previews|node_modules\/three\/(build|examples\/jsm))\/[\w./-]+$/.test(file) || file.includes('..')) throw Error()
+    if (!type || !/^\/(lab|variants|models|animated|previews|node_modules\/three\/(build|examples\/jsm))\/[\w./-]+$/.test(file) || file.includes('..')) throw Error()
     const body = await readFile(new URL(file.slice(1), root))
     res.writeHead(200,{'Content-Type':type}).end(body)
   } catch { res.writeHead(404).end() }
