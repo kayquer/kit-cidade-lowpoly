@@ -1,0 +1,4854 @@
+{
+  "agro/areal_rio": {
+    "detail": {
+      "tris": 3082,
+      "kb": 242.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 6550,
+      "kb": 721.2,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1328,
+      "kb": 121.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agro/curral_leiteria": {
+    "detail": {
+      "tris": 4798,
+      "kb": 304.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 10630,
+      "kb": 938.3,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1426,
+      "kb": 107.2,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agro/granja_aves": {
+    "detail": {
+      "tris": 3168,
+      "kb": 201.9,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 6272,
+      "kb": 558.3,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1144,
+      "kb": 93.7,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "agro/pedreira": {
+    "detail": {
+      "tris": 4408,
+      "kb": 434.3,
+      "motion": [
+        "vento",
+        "esteira",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7754,
+      "kb": 890.6,
+      "motion": [
+        "vento",
+        "esteira",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 2470,
+      "kb": 320.8,
+      "motion": [
+        "vento",
+        "esteira",
+        "agua"
+      ]
+    }
+  },
+  "agro/piscicultura": {
+    "detail": {
+      "tris": 3716,
+      "kb": 324.3,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8704,
+      "kb": 956,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1366,
+      "kb": 148.9,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agro/sede_sitio": {
+    "detail": {
+      "tris": 3778,
+      "kb": 250.5,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7814,
+      "kb": 714.7,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1446,
+      "kb": 114.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agro/silos_graos": {
+    "detail": {
+      "tris": 3064,
+      "kb": 183.3,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5360,
+      "kb": 480.2,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1344,
+      "kb": 96.2,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "agro/viveiro_mudas": {
+    "detail": {
+      "tris": 2188,
+      "kb": 188.2,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 3912,
+      "kb": 442,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1120,
+      "kb": 130.9,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "agua/barragem_subterranea": {
+    "detail": {
+      "tris": 1906,
+      "kb": 178.7,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 3436,
+      "kb": 475.3,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 704,
+      "kb": 91.6,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/bomba_agua": {
+    "detail": {
+      "tris": 1160,
+      "kb": 66.9,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1928,
+      "kb": 197.3,
+      "motion": []
+    }
+  },
+  "agua/caixa_dagua": {
+    "detail": {
+      "tris": 2776,
+      "kb": 159.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5048,
+      "kb": 430.3,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1232,
+      "kb": 75.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "agua/centro_controle_perdas": {
+    "detail": {
+      "tris": 2976,
+      "kb": 202.9,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 4852,
+      "kb": 490.1,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 964,
+      "kb": 87.3,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "agua/centro_pesquisa_agua": {
+    "detail": {
+      "tris": 4856,
+      "kb": 359.7,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 9794,
+      "kb": 950.6,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1562,
+      "kb": 148.8,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "agua/estacao_elevatoria": {
+    "detail": {
+      "tris": 2840,
+      "kb": 173.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5868,
+      "kb": 511.2,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 980,
+      "kb": 67.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "agua/estacao_filtragem": {
+    "detail": {
+      "tris": 2286,
+      "kb": 140.9,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 3654,
+      "kb": 355,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1026,
+      "kb": 68.3,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "agua/estacao_monitoramento": {
+    "detail": {
+      "tris": 2298,
+      "kb": 150.1,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 4692,
+      "kb": 457.2,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 714,
+      "kb": 57.7,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "agua/eta": {
+    "detail": {
+      "tris": 4524,
+      "kb": 309.4,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 9358,
+      "kb": 807.9,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1468,
+      "kb": 125.1,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "agua/ete": {
+    "detail": {
+      "tris": 4340,
+      "kb": 322,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8224,
+      "kb": 820.8,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1360,
+      "kb": 123.8,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/jardim_chuva": {
+    "detail": {
+      "tris": 2850,
+      "kb": 280.7,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 4342,
+      "kb": 595.9,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 894,
+      "kb": 137,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "agua/jardim_flutuante": {
+    "detail": {
+      "tris": 4200,
+      "kb": 346.6,
+      "motion": [
+        "folhagem",
+        "boia",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7278,
+      "kb": 801.1,
+      "motion": [
+        "folhagem",
+        "boia",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1488,
+      "kb": 165.7,
+      "motion": [
+        "folhagem",
+        "boia",
+        "agua"
+      ]
+    }
+  },
+  "agua/monitor_qualidade_agua": {
+    "detail": {
+      "tris": 1582,
+      "kb": 117.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 2762,
+      "kb": 347,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 554,
+      "kb": 54.2,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/piscinao": {
+    "detail": {
+      "tris": 4124,
+      "kb": 305.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8548,
+      "kb": 831.1,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1300,
+      "kb": 123,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/poco_artesiano": {
+    "detail": {
+      "tris": 1518,
+      "kb": 103.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 2562,
+      "kb": 310.2,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 686,
+      "kb": 57,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/reservatorio": {
+    "detail": {
+      "tris": 2352,
+      "kb": 136,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4376,
+      "kb": 398.8,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 868,
+      "kb": 57.8,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "agua/usina_dessalinizacao": {
+    "detail": {
+      "tris": 3456,
+      "kb": 246.7,
+      "motion": [
+        "gira",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 6340,
+      "kb": 646.4,
+      "motion": [
+        "gira",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1584,
+      "kb": 129.9,
+      "motion": [
+        "gira",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "agua/usina_reuso_agua": {
+    "detail": {
+      "tris": 3088,
+      "kb": 245.3,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 5222,
+      "kb": 614.8,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1062,
+      "kb": 106.4,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "anexos/garagem_economica": {
+    "detail": {
+      "tris": 856,
+      "kb": 54,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1536,
+      "kb": 188.9,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 420,
+      "kb": 28.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "anexos/piscina_grande": {
+    "detail": {
+      "tris": 2198,
+      "kb": 154.2,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 3582,
+      "kb": 420.7,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1142,
+      "kb": 88.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "anexos/piscina_media": {
+    "detail": {
+      "tris": 1398,
+      "kb": 105.5,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1918,
+      "kb": 278.8,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 770,
+      "kb": 66.8,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "anexos/piscina_pequena": {
+    "detail": {
+      "tris": 986,
+      "kb": 72.5,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1762,
+      "kb": 273.6,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 498,
+      "kb": 43.4,
+      "motion": [
+        "boia",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "anexos/quiosque_churrasqueira": {
+    "detail": {
+      "tris": 2016,
+      "kb": 120.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3768,
+      "kb": 364.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 796,
+      "kb": 54.7,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "anexos/telheiro_madeira": {
+    "detail": {
+      "tris": 1768,
+      "kb": 97.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3316,
+      "kb": 314.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 672,
+      "kb": 41.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "beira_rio/barco_pesca": {
+    "detail": {
+      "tris": 910,
+      "kb": 72.7,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1662,
+      "kb": 249.2,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 462,
+      "kb": 39.7,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    }
+  },
+  "beira_rio/boia_rio": {
+    "detail": {
+      "tris": 946,
+      "kb": 74.9,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1738,
+      "kb": 222.6,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 414,
+      "kb": 37.1,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    }
+  },
+  "beira_rio/canoa": {
+    "detail": {
+      "tris": 598,
+      "kb": 55.5,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1030,
+      "kb": 191,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 346,
+      "kb": 30.7,
+      "motion": [
+        "barco",
+        "agua"
+      ]
+    }
+  },
+  "beira_rio/capivara": {
+    "detail": {
+      "tris": 848,
+      "kb": 55.6,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1128,
+      "kb": 167,
+      "motion": []
+    }
+  },
+  "beira_rio/garca": {
+    "detail": {
+      "tris": 742,
+      "kb": 69.4,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1120,
+      "kb": 188.8,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 264,
+      "kb": 28.7,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "beira_rio/trapiche": {
+    "detail": {
+      "tris": 1482,
+      "kb": 113.6,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 2842,
+      "kb": 369.4,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 694,
+      "kb": 56.7,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "comercial/banco": {
+    "detail": {
+      "tris": 2370,
+      "kb": 146.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 4294,
+      "kb": 411.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 662,
+      "kb": 49.4,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "comercial/escritorio": {
+    "detail": {
+      "tris": 2748,
+      "kb": 174.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5636,
+      "kb": 500.8,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 840,
+      "kb": 64.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "comercial/feira_livre": {
+    "detail": {
+      "tris": 3976,
+      "kb": 238.4,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 7872,
+      "kb": 678.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1444,
+      "kb": 99.3,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "comercial/galeria_salas": {
+    "detail": {
+      "tris": 3420,
+      "kb": 211.2,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6124,
+      "kb": 550.7,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1176,
+      "kb": 84.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "comercial/hotel": {
+    "detail": {
+      "tris": 4052,
+      "kb": 341.9,
+      "motion": [
+        "bandeira",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 9642,
+      "kb": 1014.8,
+      "motion": [
+        "bandeira",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1316,
+      "kb": 130.9,
+      "motion": [
+        "bandeira",
+        "agua"
+      ]
+    }
+  },
+  "comercial/loja_esquina": {
+    "detail": {
+      "tris": 2996,
+      "kb": 191.2,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 5500,
+      "kb": 508.5,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 724,
+      "kb": 60.1,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "comercial/loja_simples": {
+    "detail": {
+      "tris": 2992,
+      "kb": 190.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 5452,
+      "kb": 493.7,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1124,
+      "kb": 85.6,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "comercial/mercado": {
+    "detail": {
+      "tris": 1632,
+      "kb": 112.5,
+      "motion": [
+        "porta",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 2768,
+      "kb": 314,
+      "motion": [
+        "porta",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 608,
+      "kb": 54.6,
+      "motion": [
+        "porta",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "comercial/posto_combustivel": {
+    "detail": {
+      "tris": 3244,
+      "kb": 192.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5696,
+      "kb": 536.2,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1360,
+      "kb": 89.4,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "comercial/posto_recarga": {
+    "detail": {
+      "tris": 1772,
+      "kb": 112.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3228,
+      "kb": 352.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 636,
+      "kb": 48.8,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "comercial/predio_misto": {
+    "detail": {
+      "tris": 4884,
+      "kb": 296.2,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 9056,
+      "kb": 738.6,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1440,
+      "kb": 102.3,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "comercial/restaurante": {
+    "detail": {
+      "tris": 2438,
+      "kb": 156.5,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 4102,
+      "kb": 407.7,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 810,
+      "kb": 67.5,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "comercial/shopping": {
+    "detail": {
+      "tris": 3036,
+      "kb": 205.1,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 4888,
+      "kb": 506.9,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 868,
+      "kb": 82.2,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "energia/biodigestor": {
+    "detail": {
+      "tris": 3264,
+      "kb": 208.9,
+      "motion": [
+        "gira",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5236,
+      "kb": 477.7,
+      "motion": [
+        "gira",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1408,
+      "kb": 104.6,
+      "motion": [
+        "gira",
+        "folhagem"
+      ]
+    }
+  },
+  "energia/estacao_gas": {
+    "detail": {
+      "tris": 3540,
+      "kb": 204.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 6484,
+      "kb": 540.4,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1484,
+      "kb": 92.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "energia/hidreletrica": {
+    "detail": {
+      "tris": 4838,
+      "kb": 423,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 10698,
+      "kb": 1178.7,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1442,
+      "kb": 156.7,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "energia/parque_eolico": {
+    "detail": {
+      "tris": 1882,
+      "kb": 120.9,
+      "motion": [
+        "pas",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 2826,
+      "kb": 276.9,
+      "motion": [
+        "pas",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 846,
+      "kb": 65.4,
+      "motion": [
+        "pas",
+        "folhagem"
+      ]
+    }
+  },
+  "energia/subestacao": {
+    "detail": {
+      "tris": 3656,
+      "kb": 215.9,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6996,
+      "kb": 603.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1484,
+      "kb": 95.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "energia/termeletrica": {
+    "detail": {
+      "tris": 2588,
+      "kb": 150,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 4120,
+      "kb": 318.6,
+      "motion": []
+    }
+  },
+  "energia/torre_celular": {
+    "detail": {
+      "tris": 2532,
+      "kb": 154.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4724,
+      "kb": 405.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1104,
+      "kb": 71.6,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "energia/torre_transmissao": {
+    "detail": {
+      "tris": 1732,
+      "kb": 96.1,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2964,
+      "kb": 227,
+      "motion": []
+    }
+  },
+  "energia/usina_biomassa": {
+    "detail": {
+      "tris": 3132,
+      "kb": 305,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "pbr": {
+      "tris": 4968,
+      "kb": 566.8,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "motion": {
+      "tris": 1364,
+      "kb": 209.8,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    }
+  },
+  "energia/usina_cana": {
+    "detail": {
+      "tris": 4452,
+      "kb": 452.9,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "pbr": {
+      "tris": 7200,
+      "kb": 809.1,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "motion": {
+      "tris": 1916,
+      "kb": 317,
+      "motion": [
+        "gira",
+        "folhagem",
+        "esteira"
+      ]
+    }
+  },
+  "energia/usina_carvao": {
+    "detail": {
+      "tris": 4144,
+      "kb": 281.9,
+      "motion": [
+        "esteira"
+      ]
+    },
+    "pbr": {
+      "tris": 8288,
+      "kb": 650.7,
+      "motion": [
+        "esteira"
+      ]
+    },
+    "motion": {
+      "tris": 1620,
+      "kb": 133.8,
+      "motion": [
+        "esteira"
+      ]
+    }
+  },
+  "energia/usina_mare": {
+    "detail": {
+      "tris": 2996,
+      "kb": 263.6,
+      "motion": [
+        "pas",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7192,
+      "kb": 800.6,
+      "motion": [
+        "pas",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 960,
+      "kb": 98,
+      "motion": [
+        "pas",
+        "agua"
+      ]
+    }
+  },
+  "energia/usina_nuclear": {
+    "detail": {
+      "tris": 3860,
+      "kb": 218.5,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6328,
+      "kb": 522.4,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1488,
+      "kb": 87.7,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "energia/usina_solar": {
+    "detail": {
+      "tris": 3052,
+      "kb": 178.8,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 7064,
+      "kb": 568.2,
+      "motion": []
+    }
+  },
+  "industrial/alambique": {
+    "detail": {
+      "tris": 3008,
+      "kb": 164.2,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5064,
+      "kb": 426.7,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1408,
+      "kb": 85,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "industrial/canteiro_obras": {
+    "detail": {
+      "tris": 2546,
+      "kb": 150.6,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 5582,
+      "kb": 445.2,
+      "motion": []
+    }
+  },
+  "industrial/canteiro_obras_grande": {
+    "detail": {
+      "tris": 3930,
+      "kb": 237.6,
+      "motion": [
+        "gira"
+      ]
+    },
+    "pbr": {
+      "tris": 8582,
+      "kb": 662.1,
+      "motion": [
+        "gira"
+      ]
+    },
+    "motion": {
+      "tris": 1410,
+      "kb": 93.6,
+      "motion": [
+        "gira"
+      ]
+    }
+  },
+  "industrial/fabrica": {
+    "detail": {
+      "tris": 4364,
+      "kb": 252.1,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 7600,
+      "kb": 656.3,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1444,
+      "kb": 97.3,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "industrial/galpao": {
+    "detail": {
+      "tris": 1572,
+      "kb": 90.5,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2644,
+      "kb": 244.2,
+      "motion": []
+    }
+  },
+  "industrial/galpao_chapa": {
+    "detail": {
+      "tris": 2768,
+      "kb": 164.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4916,
+      "kb": 440.3,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1348,
+      "kb": 87.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "industrial/marmoraria": {
+    "detail": {
+      "tris": 4160,
+      "kb": 243.7,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 7780,
+      "kb": 653.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1448,
+      "kb": 96.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "industrial/oficina": {
+    "detail": {
+      "tris": 2620,
+      "kb": 145.8,
+      "motion": [
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 4388,
+      "kb": 393.4,
+      "motion": [
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1212,
+      "kb": 72.3,
+      "motion": [
+        "persiana"
+      ]
+    }
+  },
+  "industrial/olaria": {
+    "detail": {
+      "tris": 3584,
+      "kb": 208.1,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 7568,
+      "kb": 613.6,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1288,
+      "kb": 79.9,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "industrial/pavilhao_arco": {
+    "detail": {
+      "tris": 4356,
+      "kb": 264.7,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 7576,
+      "kb": 637.1,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1516,
+      "kb": 106.7,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "industrial/pavilhao_vidro": {
+    "detail": {
+      "tris": 3508,
+      "kb": 200.5,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6364,
+      "kb": 566.7,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1464,
+      "kb": 93,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "industrial/porto": {
+    "detail": {
+      "tris": 3420,
+      "kb": 238.9,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7806,
+      "kb": 770.7,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1180,
+      "kb": 91.9,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "industrial/serraria": {
+    "detail": {
+      "tris": 2766,
+      "kb": 158.4,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5034,
+      "kb": 433.6,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1178,
+      "kb": 77.1,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "industrial/torrefacao_cafe": {
+    "detail": {
+      "tris": 3132,
+      "kb": 191.1,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5696,
+      "kb": 504.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1204,
+      "kb": 80.3,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "lazer/camping": {
+    "detail": {
+      "tris": 2866,
+      "kb": 189.2,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5104,
+      "kb": 473.8,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1148,
+      "kb": 95.8,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "lazer/campo_varzea": {
+    "detail": {
+      "tris": 2656,
+      "kb": 165.4,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5272,
+      "kb": 472.8,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1032,
+      "kb": 71.2,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "lazer/clube": {
+    "detail": {
+      "tris": 5008,
+      "kb": 343.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 9972,
+      "kb": 920.3,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1568,
+      "kb": 127.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "lazer/estadio": {
+    "detail": {
+      "tris": 3724,
+      "kb": 211.8,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 7836,
+      "kb": 622.7,
+      "motion": []
+    }
+  },
+  "lazer/parque_diversoes": {
+    "detail": {
+      "tris": 3480,
+      "kb": 239.4,
+      "motion": [
+        "pas",
+        "gira",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6154,
+      "kb": 564.7,
+      "motion": [
+        "pas",
+        "gira",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1438,
+      "kb": 123.1,
+      "motion": [
+        "pas",
+        "gira",
+        "vento"
+      ]
+    }
+  },
+  "mobiliario/banco_praca": {
+    "detail": {
+      "tris": 1060,
+      "kb": 58.1,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1908,
+      "kb": 177.3,
+      "motion": []
+    }
+  },
+  "mobiliario/barril_chuva": {
+    "detail": {
+      "tris": 1152,
+      "kb": 65.3,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1864,
+      "kb": 207.8,
+      "motion": []
+    }
+  },
+  "mobiliario/bebedouro": {
+    "detail": {
+      "tris": 1312,
+      "kb": 103.7,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 2664,
+      "kb": 305.3,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 548,
+      "kb": 48.9,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "mobiliario/bicicletario": {
+    "detail": {
+      "tris": 684,
+      "kb": 36.4,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 908,
+      "kb": 87.3,
+      "motion": []
+    }
+  },
+  "mobiliario/cerca_madeira": {
+    "detail": {
+      "tris": 796,
+      "kb": 44,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1356,
+      "kb": 112.1,
+      "motion": []
+    }
+  },
+  "mobiliario/cisterna": {
+    "detail": {
+      "tris": 1248,
+      "kb": 66.5,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2200,
+      "kb": 187.8,
+      "motion": []
+    }
+  },
+  "mobiliario/hidrante": {
+    "detail": {
+      "tris": 606,
+      "kb": 31,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 886,
+      "kb": 84.4,
+      "motion": []
+    }
+  },
+  "mobiliario/lixeira": {
+    "detail": {
+      "tris": 524,
+      "kb": 28,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 916,
+      "kb": 87.7,
+      "motion": []
+    }
+  },
+  "mobiliario/lixeira_seletiva": {
+    "detail": {
+      "tris": 1656,
+      "kb": 84.2,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2824,
+      "kb": 253.9,
+      "motion": []
+    }
+  },
+  "mobiliario/orelhao": {
+    "detail": {
+      "tris": 908,
+      "kb": 65.5,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1108,
+      "kb": 125.2,
+      "motion": []
+    }
+  },
+  "mobiliario/parquinho": {
+    "detail": {
+      "tris": 1072,
+      "kb": 67.2,
+      "motion": [
+        "balanco"
+      ]
+    },
+    "pbr": {
+      "tris": 1856,
+      "kb": 195.1,
+      "motion": [
+        "balanco"
+      ]
+    },
+    "motion": {
+      "tris": 532,
+      "kb": 38.5,
+      "motion": [
+        "balanco"
+      ]
+    }
+  },
+  "mobiliario/placa_educativa": {
+    "detail": {
+      "tris": 626,
+      "kb": 43,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 878,
+      "kb": 164.1,
+      "motion": []
+    }
+  },
+  "mobiliario/placa_pare": {
+    "detail": {
+      "tris": 280,
+      "kb": 15.7,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 424,
+      "kb": 54.8,
+      "motion": []
+    }
+  },
+  "mobiliario/ponto_onibus": {
+    "detail": {
+      "tris": 1408,
+      "kb": 99.8,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 2280,
+      "kb": 278.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 480,
+      "kb": 44.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "mobiliario/poste_energia": {
+    "detail": {
+      "tris": 784,
+      "kb": 45.3,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1424,
+      "kb": 139.8,
+      "motion": []
+    }
+  },
+  "mobiliario/poste_luz": {
+    "detail": {
+      "tris": 428,
+      "kb": 24.5,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 732,
+      "kb": 113.5,
+      "motion": []
+    }
+  },
+  "mobiliario/poste_solar": {
+    "detail": {
+      "tris": 704,
+      "kb": 41,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1296,
+      "kb": 154.4,
+      "motion": []
+    }
+  },
+  "mobiliario/quiosque": {
+    "detail": {
+      "tris": 1154,
+      "kb": 67.1,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2218,
+      "kb": 244.9,
+      "motion": []
+    }
+  },
+  "mobiliario/semaforo": {
+    "detail": {
+      "tris": 928,
+      "kb": 48.3,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1424,
+      "kb": 154.3,
+      "motion": []
+    }
+  },
+  "mobiliario/semaforo_pedestre": {
+    "detail": {
+      "tris": 428,
+      "kb": 25.3,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 676,
+      "kb": 110.5,
+      "motion": []
+    }
+  },
+  "mobiliario/vaso_planta": {
+    "detail": {
+      "tris": 1036,
+      "kb": 75.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1420,
+      "kb": 186.8,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 328,
+      "kb": 31,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "parques/ecoparque": {
+    "detail": {
+      "tris": 4192,
+      "kb": 287.7,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "pbr": {
+      "tris": 7200,
+      "kb": 655.1,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "motion": {
+      "tris": 1624,
+      "kb": 146.6,
+      "motion": [
+        "pas",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    }
+  },
+  "parques/parede_verde": {
+    "detail": {
+      "tris": 3232,
+      "kb": 215.3,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 6528,
+      "kb": 579.2,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 876,
+      "kb": 72.3,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "parques/parque": {
+    "detail": {
+      "tris": 4588,
+      "kb": 336.9,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8056,
+      "kb": 801.5,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1576,
+      "kb": 140.4,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "parques/parque_linear": {
+    "detail": {
+      "tris": 3598,
+      "kb": 348.5,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 7050,
+      "kb": 885,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1186,
+      "kb": 159,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "parques/telhado_verde": {
+    "detail": {
+      "tris": 5992,
+      "kb": 368.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 10308,
+      "kb": 865.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1332,
+      "kb": 102,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "publicos/biblioteca": {
+    "detail": {
+      "tris": 2576,
+      "kb": 156.9,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 4504,
+      "kb": 428.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 812,
+      "kb": 60.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "publicos/bombeiros": {
+    "detail": {
+      "tris": 1882,
+      "kb": 120,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3314,
+      "kb": 343.8,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 718,
+      "kb": 53.7,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "publicos/cemiterio": {
+    "detail": {
+      "tris": 4770,
+      "kb": 283.6,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 10866,
+      "kb": 863,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1446,
+      "kb": 93.3,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "publicos/centro_pesquisa": {
+    "detail": {
+      "tris": 3730,
+      "kb": 227,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 7262,
+      "kb": 658.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1322,
+      "kb": 93.3,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "publicos/centro_tecnologia": {
+    "detail": {
+      "tris": 2286,
+      "kb": 140,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 3778,
+      "kb": 359.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 794,
+      "kb": 58.5,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "publicos/escola": {
+    "detail": {
+      "tris": 5768,
+      "kb": 382.7,
+      "motion": [
+        "vento",
+        "bandeira",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 11300,
+      "kb": 1003,
+      "motion": [
+        "vento",
+        "bandeira",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1488,
+      "kb": 121.3,
+      "motion": [
+        "vento",
+        "bandeira",
+        "persiana"
+      ]
+    }
+  },
+  "publicos/hospital": {
+    "detail": {
+      "tris": 4036,
+      "kb": 235.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 7864,
+      "kb": 677.6,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1224,
+      "kb": 79.6,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "publicos/igreja_matriz": {
+    "detail": {
+      "tris": 4604,
+      "kb": 273.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 8772,
+      "kb": 726.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1200,
+      "kb": 84.3,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "publicos/monumento": {
+    "detail": {
+      "tris": 3220,
+      "kb": 234.9,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 4484,
+      "kb": 511.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1212,
+      "kb": 95.6,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "publicos/museu": {
+    "detail": {
+      "tris": 3730,
+      "kb": 226.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 6526,
+      "kb": 571.1,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1238,
+      "kb": 86.7,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "publicos/policia": {
+    "detail": {
+      "tris": 3068,
+      "kb": 187.2,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 5516,
+      "kb": 519.8,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 844,
+      "kb": 64.6,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "publicos/posto_saude": {
+    "detail": {
+      "tris": 2608,
+      "kb": 166,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 4304,
+      "kb": 413.2,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 796,
+      "kb": 67.6,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "publicos/prefeitura": {
+    "detail": {
+      "tris": 4862,
+      "kb": 350.7,
+      "motion": [
+        "bandeira",
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 8986,
+      "kb": 858.6,
+      "motion": [
+        "bandeira",
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1314,
+      "kb": 127.4,
+      "motion": [
+        "bandeira",
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "publicos/universidade": {
+    "detail": {
+      "tris": 5704,
+      "kb": 349.6,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 10148,
+      "kb": 835.9,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1424,
+      "kb": 110.7,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_alto_padrao": {
+    "detail": {
+      "tris": 4260,
+      "kb": 285.3,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8130,
+      "kb": 745.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1448,
+      "kb": 117.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "residencial/casa_economica": {
+    "detail": {
+      "tris": 2376,
+      "kb": 152.2,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4604,
+      "kb": 438.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 888,
+      "kb": 64.7,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casa_encosta": {
+    "detail": {
+      "tris": 3836,
+      "kb": 251.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 7264,
+      "kb": 636.1,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1040,
+      "kb": 93.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_madeira_sul": {
+    "detail": {
+      "tris": 3296,
+      "kb": 199.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5484,
+      "kb": 497.7,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1404,
+      "kb": 90.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residencial/casa_media": {
+    "detail": {
+      "tris": 2980,
+      "kb": 189.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 4888,
+      "kb": 473.9,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1088,
+      "kb": 81.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residencial/casa_medio_alta": {
+    "detail": {
+      "tris": 2996,
+      "kb": 189.8,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5408,
+      "kb": 489.8,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1112,
+      "kb": 81.2,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casa_simples": {
+    "detail": {
+      "tris": 2268,
+      "kb": 150.6,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3808,
+      "kb": 395.7,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 656,
+      "kb": 59.7,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_simples_b": {
+    "detail": {
+      "tris": 2268,
+      "kb": 150.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3808,
+      "kb": 395.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 656,
+      "kb": 59.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_simples_c": {
+    "detail": {
+      "tris": 2268,
+      "kb": 150.8,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3808,
+      "kb": 382.5,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 656,
+      "kb": 59.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_simples_precario": {
+    "detail": {
+      "tris": 2816,
+      "kb": 177.7,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5076,
+      "kb": 489,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1048,
+      "kb": 78.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casa_simples_regular": {
+    "detail": {
+      "tris": 2042,
+      "kb": 130.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3582,
+      "kb": 371.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 646,
+      "kb": 51.6,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casa_sobrado": {
+    "detail": {
+      "tris": 3636,
+      "kb": 234.9,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 6136,
+      "kb": 564.2,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1380,
+      "kb": 102.5,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casa_sotao": {
+    "detail": {
+      "tris": 3514,
+      "kb": 228.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5246,
+      "kb": 508.9,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1362,
+      "kb": 100.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residencial/casa_terraco": {
+    "detail": {
+      "tris": 4756,
+      "kb": 300,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 8456,
+      "kb": 738.2,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1448,
+      "kb": 112.7,
+      "motion": [
+        "folhagem",
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casas_comunidade": {
+    "detail": {
+      "tris": 3384,
+      "kb": 211.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 5424,
+      "kb": 503.8,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1264,
+      "kb": 92.3,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casas_geminadas": {
+    "detail": {
+      "tris": 2328,
+      "kb": 157.6,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3776,
+      "kb": 383.6,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 660,
+      "kb": 59.9,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casas_geminadas_b": {
+    "detail": {
+      "tris": 2328,
+      "kb": 158.3,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 3776,
+      "kb": 385.5,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 660,
+      "kb": 61.2,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/casas_geminadas_precario": {
+    "detail": {
+      "tris": 2826,
+      "kb": 179.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4930,
+      "kb": 482.2,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1094,
+      "kb": 81.1,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/casas_geminadas_regular": {
+    "detail": {
+      "tris": 2126,
+      "kb": 139.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3574,
+      "kb": 361.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 674,
+      "kb": 53.7,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/condominio_guarita": {
+    "detail": {
+      "tris": 4074,
+      "kb": 287.9,
+      "motion": [
+        "vento",
+        "cancela",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8378,
+      "kb": 822.5,
+      "motion": [
+        "vento",
+        "cancela",
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1468,
+      "kb": 127.6,
+      "motion": [
+        "vento",
+        "cancela",
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "residencial/conjunto_habitacional": {
+    "detail": {
+      "tris": 3660,
+      "kb": 234.7,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 7336,
+      "kb": 675.5,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1324,
+      "kb": 96.6,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/palafitas": {
+    "detail": {
+      "tris": 3538,
+      "kb": 249.3,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 6684,
+      "kb": 697.1,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1538,
+      "kb": 116.9,
+      "motion": [
+        "folhagem",
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "residencial/predio_alto": {
+    "detail": {
+      "tris": 3712,
+      "kb": 219.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 7356,
+      "kb": 605.1,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1240,
+      "kb": 82.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residencial/predio_apartamentos": {
+    "detail": {
+      "tris": 5796,
+      "kb": 345.4,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 10532,
+      "kb": 855.2,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1280,
+      "kb": 91.8,
+      "motion": [
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "residencial/predio_apartamentos_precario": {
+    "detail": {
+      "tris": 5794,
+      "kb": 333.5,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 10754,
+      "kb": 866.5,
+      "motion": []
+    }
+  },
+  "residencial/predio_apartamentos_regular": {
+    "detail": {
+      "tris": 5576,
+      "kb": 324.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 10312,
+      "kb": 829.9,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 1276,
+      "kb": 83.2,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "residencial/predio_economico": {
+    "detail": {
+      "tris": 5192,
+      "kb": 305,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 9204,
+      "kb": 750.6,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1320,
+      "kb": 90.4,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "residuos/aterro_sanitario": {
+    "detail": {
+      "tris": 4162,
+      "kb": 278.7,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 8358,
+      "kb": 772.6,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 1550,
+      "kb": 123.1,
+      "motion": [
+        "vento",
+        "agua"
+      ]
+    }
+  },
+  "residuos/cooperativa_reciclagem": {
+    "detail": {
+      "tris": 4042,
+      "kb": 350.7,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "pbr": {
+      "tris": 7798,
+      "kb": 757.2,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    },
+    "motion": {
+      "tris": 1470,
+      "kb": 206.2,
+      "motion": [
+        "gira",
+        "vento",
+        "folhagem",
+        "esteira"
+      ]
+    }
+  },
+  "residuos/ferro_velho": {
+    "detail": {
+      "tris": 3952,
+      "kb": 251,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 8188,
+      "kb": 696.8,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1324,
+      "kb": 101.5,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residuos/lixao": {
+    "detail": {
+      "tris": 4262,
+      "kb": 256,
+      "motion": [
+        "gira"
+      ]
+    },
+    "pbr": {
+      "tris": 9292,
+      "kb": 743.6,
+      "motion": [
+        "gira"
+      ]
+    },
+    "motion": {
+      "tris": 1496,
+      "kb": 95.9,
+      "motion": [
+        "gira"
+      ]
+    }
+  },
+  "residuos/patio_compostagem": {
+    "detail": {
+      "tris": 3168,
+      "kb": 213.3,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 5830,
+      "kb": 537.8,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1158,
+      "kb": 100,
+      "motion": [
+        "gira",
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "residuos/ponto_coleta": {
+    "detail": {
+      "tris": 2164,
+      "kb": 133.4,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 3828,
+      "kb": 378.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 832,
+      "kb": 61.1,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/asfalto_cruzamento": {
+    "detail": {
+      "tris": 1036,
+      "kb": 62.2,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 2124,
+      "kb": 257.7,
+      "motion": []
+    }
+  },
+  "ruas/asfalto_curva": {
+    "detail": {
+      "tris": 732,
+      "kb": 46.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 860,
+      "kb": 174.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 548,
+      "kb": 34.3,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/asfalto_faixa_pedestre": {
+    "detail": {
+      "tris": 452,
+      "kb": 28.7,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 900,
+      "kb": 174.4,
+      "motion": []
+    }
+  },
+  "ruas/asfalto_ponta": {
+    "detail": {
+      "tris": 972,
+      "kb": 63.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1308,
+      "kb": 209.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 524,
+      "kb": 34.6,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/asfalto_reta": {
+    "detail": {
+      "tris": 356,
+      "kb": 23.4,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 804,
+      "kb": 167.5,
+      "motion": []
+    }
+  },
+  "ruas/asfalto_t": {
+    "detail": {
+      "tris": 648,
+      "kb": 41.6,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 1416,
+      "kb": 210.3,
+      "motion": []
+    }
+  },
+  "ruas/avenida_canteiro": {
+    "detail": {
+      "tris": 1120,
+      "kb": 84.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1976,
+      "kb": 271.9,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 320,
+      "kb": 33.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/calcada": {
+    "detail": {
+      "tris": 204,
+      "kb": 13.8,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 396,
+      "kb": 103.3,
+      "motion": []
+    }
+  },
+  "ruas/ciclovia": {
+    "detail": {
+      "tris": 1340,
+      "kb": 84.6,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 2712,
+      "kb": 322,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 500,
+      "kb": 37.5,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "ruas/estacionamento": {
+    "detail": {
+      "tris": 688,
+      "kb": 47.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 1284,
+      "kb": 236.1,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 320,
+      "kb": 25.8,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "ruas/passagem_nivel": {
+    "detail": {
+      "tris": 2024,
+      "kb": 124.3,
+      "motion": [
+        "cancela"
+      ]
+    },
+    "pbr": {
+      "tris": 3912,
+      "kb": 404.2,
+      "motion": [
+        "cancela"
+      ]
+    },
+    "motion": {
+      "tris": 936,
+      "kb": 65.9,
+      "motion": [
+        "cancela"
+      ]
+    }
+  },
+  "ruas/ponte": {
+    "detail": {
+      "tris": 1856,
+      "kb": 153.5,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 4714,
+      "kb": 538.7,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 588,
+      "kb": 54.8,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "ruas/ponte_terra": {
+    "detail": {
+      "tris": 2344,
+      "kb": 174.8,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 5042,
+      "kb": 558.3,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 984,
+      "kb": 73.8,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "ruas/praca": {
+    "detail": {
+      "tris": 1656,
+      "kb": 123.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 2696,
+      "kb": 303.8,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 496,
+      "kb": 50,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "ruas/praca_pedagio": {
+    "detail": {
+      "tris": 2220,
+      "kb": 148,
+      "motion": [
+        "cancela",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 4260,
+      "kb": 445,
+      "motion": [
+        "cancela",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 924,
+      "kb": 73.1,
+      "motion": [
+        "cancela",
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/rotatoria": {
+    "detail": {
+      "tris": 2600,
+      "kb": 181.6,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 3916,
+      "kb": 437.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 1048,
+      "kb": 84.3,
+      "motion": [
+        "folhagem",
+        "vento"
+      ]
+    }
+  },
+  "ruas/terra_curva": {
+    "detail": {
+      "tris": 628,
+      "kb": 44.9,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 836,
+      "kb": 131.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 484,
+      "kb": 37.4,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/terra_reta": {
+    "detail": {
+      "tris": 408,
+      "kb": 39.7,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 600,
+      "kb": 124.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 160,
+      "kb": 23.2,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/transicao_asfalto_terra": {
+    "detail": {
+      "tris": 1256,
+      "kb": 94.9,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 2380,
+      "kb": 314.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 524,
+      "kb": 49.9,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/trilho_curva": {
+    "detail": {
+      "tris": 1084,
+      "kb": 74.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1772,
+      "kb": 216.2,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 596,
+      "kb": 44.7,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "ruas/trilho_reta": {
+    "detail": {
+      "tris": 984,
+      "kb": 72.1,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 2088,
+      "kb": 241.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 316,
+      "kb": 33.3,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "terreno/agua": {
+    "detail": {
+      "tris": 652,
+      "kb": 81.9,
+      "motion": [
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1974,
+      "kb": 302.8,
+      "motion": [
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 184,
+      "kb": 29.2,
+      "motion": [
+        "agua"
+      ]
+    }
+  },
+  "terreno/areia": {
+    "detail": {
+      "tris": 246,
+      "kb": 23.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 406,
+      "kb": 102.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 90,
+      "kb": 13.8,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "terreno/arvores_mata": {
+    "detail": {
+      "tris": 616,
+      "kb": 53.6,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 848,
+      "kb": 158.9,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 208,
+      "kb": 28.7,
+      "motion": [
+        "vento",
+        "folhagem"
+      ]
+    }
+  },
+  "terreno/grama": {
+    "detail": {
+      "tris": 88,
+      "kb": 6.4,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 216,
+      "kb": 79,
+      "motion": []
+    }
+  },
+  "terreno/margem_canto": {
+    "detail": {
+      "tris": 618,
+      "kb": 60.2,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 826,
+      "kb": 188.2,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 370,
+      "kb": 41.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "terreno/margem_reta": {
+    "detail": {
+      "tris": 756,
+      "kb": 83.5,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "pbr": {
+      "tris": 1690,
+      "kb": 288.9,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    },
+    "motion": {
+      "tris": 224,
+      "kb": 37,
+      "motion": [
+        "folhagem",
+        "agua"
+      ]
+    }
+  },
+  "terreno/morro": {
+    "detail": {
+      "tris": 400,
+      "kb": 35.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 608,
+      "kb": 121,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 108,
+      "kb": 15.5,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "terreno/rampa": {
+    "detail": {
+      "tris": 152,
+      "kb": 16,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 312,
+      "kb": 92.6,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 56,
+      "kb": 10.9,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "terreno/terra": {
+    "detail": {
+      "tris": 436,
+      "kb": 39.2,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 612,
+      "kb": 123,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 144,
+      "kb": 19.1,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "transporte/aeroporto": {
+    "detail": {
+      "tris": 3656,
+      "kb": 241.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 5920,
+      "kb": 584.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1512,
+      "kb": 119.3,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "transporte/estacao_trem": {
+    "detail": {
+      "tris": 5162,
+      "kb": 325.9,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 9890,
+      "kb": 824,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1510,
+      "kb": 116.4,
+      "motion": [
+        "vento",
+        "folhagem",
+        "persiana"
+      ]
+    }
+  },
+  "transporte/rodoviaria": {
+    "detail": {
+      "tris": 4668,
+      "kb": 273,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "pbr": {
+      "tris": 7968,
+      "kb": 697.7,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    },
+    "motion": {
+      "tris": 1460,
+      "kb": 99.6,
+      "motion": [
+        "vento",
+        "persiana"
+      ]
+    }
+  },
+  "vegetacao/araucaria": {
+    "detail": {
+      "tris": 924,
+      "kb": 50.1,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 1240,
+      "kb": 157.9,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 548,
+      "kb": 32.5,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "vegetacao/arbustos": {
+    "detail": {
+      "tris": 800,
+      "kb": 70.5,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 800,
+      "kb": 125.3,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 200,
+      "kb": 26.8,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "vegetacao/buriti": {
+    "detail": {
+      "tris": 1194,
+      "kb": 71.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 1512,
+      "kb": 170.7,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 636,
+      "kb": 40.2,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "vegetacao/composteira": {
+    "detail": {
+      "tris": 3396,
+      "kb": 194.2,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 5892,
+      "kb": 503.5,
+      "motion": []
+    }
+  },
+  "vegetacao/horta": {
+    "detail": {
+      "tris": 1402,
+      "kb": 111.4,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "pbr": {
+      "tris": 1926,
+      "kb": 252.8,
+      "motion": [
+        "folhagem"
+      ]
+    },
+    "motion": {
+      "tris": 494,
+      "kb": 54.7,
+      "motion": [
+        "folhagem"
+      ]
+    }
+  },
+  "vegetacao/ipe_amarelo": {
+    "detail": {
+      "tris": 1064,
+      "kb": 76.5,
+      "motion": [
+        "vento"
+      ]
+    },
+    "pbr": {
+      "tris": 1200,
+      "kb": 183.3,
+      "motion": [
+        "vento"
+      ]
+    },
+    "motion": {
+      "tris": 388,
+      "kb": 29.8,
+      "motion": [
+        "vento"
+      ]
+    }
+  },
+  "vegetacao/pedras": {
+    "detail": {
+      "tris": 352,
+      "kb": 27.8,
+      "motion": []
+    },
+    "pbr": {
+      "tris": 416,
+      "kb": 102.4,
+      "motion": []
+    }
+  },
+  "veiculos/ambulancia": {
+    "detail": {
+      "tris": 1552,
+      "kb": 91.8,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2272,
+      "kb": 197.2,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 624,
+      "kb": 48.1,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/bicicleta": {
+    "detail": {
+      "tris": 564,
+      "kb": 34.7,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 812,
+      "kb": 92.1,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 332,
+      "kb": 24.8,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/caminhao": {
+    "detail": {
+      "tris": 1796,
+      "kb": 104.7,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2516,
+      "kb": 209.9,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 676,
+      "kb": 53.6,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/caminhao_bombeiros": {
+    "detail": {
+      "tris": 2436,
+      "kb": 139.4,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 3636,
+      "kb": 287,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 1028,
+      "kb": 72.5,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/caminhao_lixo": {
+    "detail": {
+      "tris": 1544,
+      "kb": 91.1,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2296,
+      "kb": 196.4,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 616,
+      "kb": 47.4,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/caminhao_pipa": {
+    "detail": {
+      "tris": 2312,
+      "kb": 126.9,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 3480,
+      "kb": 265.3,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 856,
+      "kb": 60,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/carro": {
+    "detail": {
+      "tris": 1328,
+      "kb": 77.2,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2016,
+      "kb": 175.2,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 464,
+      "kb": 35.9,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/carro_eletrico": {
+    "detail": {
+      "tris": 1352,
+      "kb": 80.5,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2040,
+      "kb": 179.4,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 488,
+      "kb": 39.2,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/onibus": {
+    "detail": {
+      "tris": 1448,
+      "kb": 85.5,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2024,
+      "kb": 179,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 616,
+      "kb": 47.2,
+      "motion": [
+        "roda"
+      ]
+    }
+  },
+  "veiculos/taxi": {
+    "detail": {
+      "tris": 1448,
+      "kb": 85.5,
+      "motion": [
+        "roda"
+      ]
+    },
+    "pbr": {
+      "tris": 2216,
+      "kb": 191.7,
+      "motion": [
+        "roda"
+      ]
+    },
+    "motion": {
+      "tris": 520,
+      "kb": 41,
+      "motion": [
+        "roda"
+      ]
+    }
+  }
+}
