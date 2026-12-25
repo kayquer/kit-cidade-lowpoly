@@ -70,6 +70,21 @@ Abra o [montador local](http://127.0.0.1:4185/lab/cidade.html). Busque uma das 2
 - A composição fica salva no navegador e endereço atuais. **Copiar bairro** gera um link com as peças e orientações. O destinatário precisa de acesso ao servidor. Para outro computador com o kit, copie o trecho iniciado em #v1= ou #v2= para o fim do endereço do montador local. Uma cópia aberta pelo link só substitui o bairro local mediante confirmação em **Salvar cópia local**.
 - **Baixar GLB** exporta os 63 lotes com as camadas e escalas aplicadas. Veículos em circulação, pedestres, câmera e luzes da simulação ficam de fora.
 
+## Ambiente e fotografia com ray tracing
+
+[Abrir com o modo ativado](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html?estilo=pbr&rt=1&vista=rua&clima=chuva) · [Testar localmente](http://127.0.0.1:4185/lab/cidade.html?estilo=pbr&rt=1&vista=rua&clima=chuva)
+
+O botão **Ray tracing** ativa ou desativa o painel no montador. A opção funciona nos três estilos e fica desligada por padrão. Use **Ambiente e foto** para reabrir o painel recolhido.
+
+1. Ajuste chuva, umidade, quantidade e extensão das poças. A intensidade máxima molha o piso em cerca de dez segundos de simulação. Pós-chuva começa com o piso molhado e seca em 16 segundos. O controle de umidade seleciona o modo manual.
+2. Regule a rugosidade geral ou por material. Clique com o botão direito em um lote e selecione a camada para mudar o acabamento. O link do bairro e o histórico preservam esses acabamentos. Eles aparecem quando o modo está ativo. Estilo, rua e chuva podem ser definidos pelo endereço. Os demais ajustes de ambiente são temporários.
+3. Escolha a vista aérea, da rua, livre ou cinematográfica. Na câmera livre, arraste para olhar, use WASD para mover e Q/E para descer ou subir. H alterna a interface. **Passear** continua disponível no circuito original.
+4. Escolha uma resolução entre 25% e 100% da resolução do editor. Em **Reflexos**, selecione **Ray tracing na foto** e clique em **Renderizar foto**. Confira o resultado e clique em **Baixar PNG**. O GLB continua sendo uma exportação estática, sem os efeitos de iluminação do navegador.
+
+A prévia animada usa reflexos aproximados e mantém o espelho planar da água em PBR. A foto híbrida preserva a imagem primária rasterizada com as texturas e sombras do editor. Um índice espacial (BVH) é criado no instante da captura, incluindo veículos visíveis e superfícies deformadas. O shader traça uma reflexão nos materiais brilhantes. Os objetos refletidos usam cor, emissão e iluminação simplificadas. A captura limita a cena a 650 mil triângulos e o trabalho de busca por raio a 1.400 nós. Se a cena exceder o limite, reduza o detalhe ou escolha reflexos econômicos. O tempo de captura depende da GPU.
+
+A chuva, os materiais e o cálculo da película de óleo foram adaptados de [Cidade BR · Depois da chuva](https://github.com/kayquer/cidade-br-raytracing) (CC0). Execute `npm run test:studio` com o Chromium configurado em CHROME_PATH para testar a foto e os controles.
+
 ## Versão pública
 
 O [laboratório online](https://kayquer.github.io/kit-cidade-lowpoly/) usa a branch gh-pages. Após instalar as dependências, execute `node tools/pages.js` para gerar os arquivos estáticos em `dist/` para o caminho `/kit-cidade-lowpoly/`. A publicação é manual, separada da branch main.

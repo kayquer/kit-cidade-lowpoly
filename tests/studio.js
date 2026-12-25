@@ -1,0 +1,63 @@
+import {chromium} from 'playwright'
+import {server} from '../lab/server.js'
+import assert from 'node:assert/strict'
+import {readFile} from 'node:fs/promises'
+server.listen(0,'127.0.0.1')
+let browser
+try{
+  browser=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--enable-unsafe-swiftshader']})
+  const page=await browser.newPage({viewport:{width:1230,height:780},deviceScaleFactor:.55})
+  const errors=[]
+  function fail(e){if(errors.length<2)console.error(e);errors.push(e)}
+  page.on('pageerror',e=>fail(e.message))
+  page.on('console',m=>{if(m.type()==='error')fail(m.text())})
+  page.on('response',r=>{if(!r.ok())fail(r.url())})
+  page.setDefaultTimeout(45000)
+  const url='http://127.0.0.1:'+server.address().port+'/lab/cidade.html'
+  await page.goto(url+'?estilo=pbr&rt=1&vista=rua&clima=chuva')
+  await page.waitForSelector('#studioPanel:visible')
+  assert.equal(await page.inputValue('#view'),'street')
+  assert.equal(await page.inputValue('#weather'),'rain')
+  await page.locator('#quality').press('Home')
+  await page.locator('#quality').press('End')
+  assert.deepEqual(errors,[])
+  if(process.env.CITY_PREVIEW)await page.screenshot({path:process.env.CITY_PREVIEW+'-studio.jpg'})
+  await page.click('#shoot')
+  await page.waitForFunction(()=>document.querySelector('#photo').open||!document.querySelector('#shoot').disabled)
+  console.log('Foto:',await page.innerText('#report'),await page.innerText('#stats'))
+  assert.ok(await page.isVisible('#photo'))
+  const [download]=await Promise.all([page.waitForEvent('download'),page.click('#png')])
+  const bytes=await readFile(await download.path())
+  assert.ok(bytes.length>1000)
+  assert.equal(bytes.toString('ascii',1,4),'PNG')
+  if(process.env.CITY_PREVIEW)await download.saveAs(process.env.CITY_PREVIEW+'-rays.png')
+  await page.click('#back')
+  await page.selectOption('#view','edit')
+  await page.locator('canvas').click({button:'right'})
+  await page.selectOption('#surface',{index:2})
+  await page.waitForSelector('#undo:enabled')
+  await page.reload()
+  await page.waitForSelector('#studioPanel:visible')
+  await page.click('#fold')
+  await page.locator('canvas').click({button:'right'})
+  assert.equal(await page.inputValue('#surface'),'Espelhado')
+  await page.click('#dismiss')
+  await page.selectOption('#style','low')
+  await page.waitForSelector('#style:enabled')
+  assert.equal(new URL(page.url()).searchParams.get('rt'),'1')
+  await page.click('#panelToggle')
+  await page.selectOption('#view','free')
+  await page.keyboard.press('w')
+  await page.keyboard.press('h')
+  assert.ok(await page.isVisible('#restoreUI'))
+  await page.click('#restoreUI')
+  await page.click('#panelToggle')
+  await page.selectOption('#view','cinema')
+  await page.click('#studio')
+  assert.equal(await page.getAttribute('#studio','aria-pressed'),'false')
+  assert.ok(!page.url().includes('rt='))
+  assert.deepEqual(errors,[])
+}finally{
+  await browser?.close()
+  server.close()
+}

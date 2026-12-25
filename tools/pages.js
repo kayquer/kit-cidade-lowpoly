@@ -5,7 +5,7 @@ mkdirSync('dist/lab',{recursive:true})
 for(const dir of ['models','variants','animated','previews','LICENSE']){
   cpSync(dir,'dist/'+dir,{recursive:true})
 }
-for(const file of ['index.html','cidade.html','app.js','styles.js','water.js','cidade.js','planner.js','cidade.css','route.js','style.css']){
+for(const file of ['index.html','cidade.html','app.js','styles.js','water.js','cidade.js','planner.js','studio.js','weather.js','rays.js','cidade.css','route.js','style.css']){
   const source = readFileSync('lab/'+file,'utf8')
   const page = source.replace(/(["'])\/(?=(lab|variants|models|animated|previews|node_modules)\/|")/g,'$1'+base)
     .replaceAll(base+'node_modules/three/',base+'three/')

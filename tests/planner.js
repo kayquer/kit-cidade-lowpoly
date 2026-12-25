@@ -39,3 +39,10 @@ console.log('Traçados, camadas e links do montador validados')
 assert.deepEqual(strokeCells(0,8),[0,1,2,3,4,5,6,7,8])
 assert.deepEqual(strokeCells(30,0),[30,20,10,0])
 assert.deepEqual(strokeCells(10,10),[10])
+
+const coated=initial.slice()
+coated[0]=[[grass,0,100,0,0,2]]
+const finishLink=serialize(coated,initial,free,palette)
+assert.ok(finishLink.startsWith('v2='))
+assert.deepEqual(parse(finishLink,initial,free,palette),coated)
+assert.equal(parse(finishLink.replace('.2_', '.5_'),initial,free,palette),undefined)

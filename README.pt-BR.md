@@ -4,6 +4,8 @@
 
 [Laboratório 3D](https://kayquer.github.io/kit-cidade-lowpoly/) · [Montar cidade](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html) — Explore os 207 modelos, busque por CNAE e ajuste a luz e a chuva. Node.js 22.8+ · `npm ci` → `npm start` → http://127.0.0.1:4185/.
 
+**[Abrir a rua com chuva e ray tracing ativado](https://kayquer.github.io/kit-cidade-lowpoly/lab/cidade.html?estilo=pbr&rt=1&vista=rua&clima=chuva)** · Use **Renderizar foto** para gerar um PNG com uma reflexão por raio. O editor usa uma prévia leve durante a montagem.
+
 Os 207 originais também têm versões [detalhadas](variants/detail/) e [com texturas PBR](variants/pbr/), que mantêm as proporções estilizadas. Os limites de tamanho e triângulos se aplicam aos originais em `models/`. Há [173 modelos animados](variants/motion/) nos três estilos, com esteiras em movimento, bandeiras e vegetação ao vento. As ondas movimentam 71 superfícies de água em 44 modelos por estilo.
 
 ![Bairro low poly montado com o Kit Cidade Low Poly: casas, ruas modulares, árvores e veículos](previews/capa.jpg)

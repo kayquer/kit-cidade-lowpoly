@@ -130,11 +130,12 @@ export function waterView(renderer,scene,camera,sun){
       }
     }
   }
-  function update(root,time,light,rain=false){
+  function update(root,time,light,rain=false,reflections=true){
     shared.waterClock.value = time
     shared.lightLevel.value = light
     shared.rainAmount.value = Number(rain)
-    shared.reflectLevel.value = 1
+    shared.reflectLevel.value = Number(reflections)
+    if(!reflections)return
     const surfaces = []
     root.traverseVisible(o=>{if(o.userData.reflectWater) surfaces.push(o)})
     if(!surfaces.length) return
