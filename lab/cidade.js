@@ -1,3 +1,4 @@
+import {studio} from './studio.js'
 import {strokeCells,index,footprint,connect,base,grass,same,serialize,parse} from './planner.js'
 import {waterView} from './water.js'
 import {style,asset,lighting,release} from './styles.js'
@@ -28,7 +29,7 @@ Object.assign(sun.shadow.camera,{left:-13,right:13,top:13,bottom:-13})
 sun.shadow.camera.updateProjectionMatrix()
 sun.shadow.normalBias = .008
 scene.add(city,sky,sun)
-let overhead=false
+let overhead=false, advanced, framed=false
 function frame(){
   controls.target.set(0,0,0)
   camera.position.set(...(overhead?[0,32,.001]:[-11,20,-21])).multiplyScalar(Math.max(1,1.14/camera.aspect))
@@ -38,7 +39,8 @@ new ResizeObserver(()=>{
   camera.aspect = stage.clientWidth/stage.clientHeight
   camera.updateProjectionMatrix()
   renderer.setSize(stage.clientWidth,stage.clientHeight)
-  frame()
+  if(!framed||(!advanced?.active&&!walking))frame()
+  framed=true
 }).observe(stage)
 
 const palette = [
@@ -74,9 +76,11 @@ function paint(lot,layers){
   lotMixers.set(lot,mixers)
   lot.clear()
   if(!/^(ruas|terreno)\//.test(layers[0][0])) lot.add(assets[grass].root.clone())
-  for(const [id,r,s,x,z] of layers){
+  for(const [id,r,s,x,z,finish=0] of layers){
     const {root,fit}=assets[id]
     const piece=root.clone()
+    piece.userData.assetId=id
+    piece.userData.finish=finish
     piece.rotation.y=r*Math.PI/2
     piece.scale.setScalar(fit*s/100)
     piece.position.set(x/100,0,z/100)
@@ -117,7 +121,7 @@ await loadSet(plan,currentStyle,assets).catch(error=>{
 plan.forEach((lot,i)=>paint(city.children[i],lot))
 const modes=document.querySelectorAll('[data-mode]'), past=[], future=[]
 let mode='single', stroke=null
-let brush=palette[0], angle=0, anchor=null
+let brush=palette[0], angle=0, anchor=null, coating=0
 const value=id=>Number($('#'+id).value)
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const categories={agua:'Água e saneamento',beira_rio:'Beira-rio',publicos:'Públicos',vegetacao:'Vegetação',mobiliario:'Mobiliário',residuos:'Resíduos',veiculos:'Veículos'}
@@ -152,7 +156,9 @@ function tool(){
   for(const b of $('nav').children) b.setAttribute('aria-current',palette[b.value]===brush)
 }
 function cancel(){endStroke();$('#block').hidden=true;anchor=null;tool()}
-function choose(id,r=0,s=100,x=0,z=0){
+function choose(id,r=0,s=100,x=0,z=0,finish=0){
+  coating=finish
+  advanced.exitCamera()
   brush=id
   angle=r
   if(!['add','area','line'].includes(mode)) mode='single'
@@ -206,6 +212,7 @@ for(const el of sliders){
 }
 $('#reset').onclick=()=>sliders.forEach(el=>{el.value=el.defaultValue;el.oninput()})
 for(const button of modes) button.onclick=()=>{
+  advanced.exitCamera()
   mode=button.dataset.mode
   if(mode==='forest'||mode==='add') $('#adjust').open=true
   cancel()
@@ -213,13 +220,14 @@ for(const button of modes) button.onclick=()=>{
 $('#rotate').onclick=()=>{angle=(angle+1)%4;tool()}
 $('#lock').onchange=cancel
 $('#top').onclick=()=>{
+  advanced.exitCamera()
   overhead=!overhead
   frame()
   $('#top').textContent=overhead?'Perspectiva':'Vista superior'
   cancel()
 }
 function sync(){
-  const intact=initial.every((lot,i)=>free.includes(i)||same(lot[0],plan[i][0]))
+  const intact=initial.every((lot,i)=>free.includes(i)||same(lot[0],plan[i][0].slice(0,5)))
   for(const id of ['traffic','people','walk']) $('#'+id).disabled=!intact
   $('#walk').title=intact?'':'Reponha o circuito para passear'
   $('#walk').textContent=walking?'Voltar ao mapa':intact?'Passear':'Sem circuito'
@@ -246,6 +254,7 @@ async function apply(next,direction='edit'){
       if(past.length>100) past.shift()
     }
     next.forEach((lot,i)=>{if(!same(lot,plan[i])) paint(city.children[i],lot)})
+    advanced.changed()
     plan=next
     save()
   }catch(error){
@@ -282,7 +291,7 @@ function hit(e){
 }
 const locked=i=>$('#lock').checked&&!free.includes(i)
 const block=$('#block'), layer=$('#layer')
-const settings=()=>[brush,angle,value('size'),value('dx'),value('dz')]
+const settings=()=>[brush,angle,value('size'),value('dx'),value('dz'),...(coating?[coating]:[])]
 const segmented=()=>['line','area','road'].includes(mode)
 function highlight(cells){
   preview.children.forEach((o,j)=>{o.visible=cells.has(j)})
@@ -300,6 +309,9 @@ function openBlock(i,x,y){
   layer.replaceChildren()
   lot.forEach(([id,r],k)=>layer.add(new Option((k+1)+' · '+name(id)+' · '+r*90+'°',k)))
   layer.selectedIndex=lot.length-1
+  layer.onchange=()=>{$('#surface').selectedIndex=lot[layer.selectedIndex][5]||0}
+  layer.onchange()
+  $('#surface').disabled=locked(i)
   block.dataset.lot=i
   for(const b of block.querySelectorAll('[data-action]')) b.disabled=locked(i)&&b.dataset.action!=='copy'
   $('#protected').hidden=!locked(i)
@@ -308,6 +320,15 @@ function openBlock(i,x,y){
   block.style.top=Math.max(4,Math.min(y,innerHeight-block.offsetHeight-6))+'px'
   highlight(new Set([i]))
   layer.focus({preventScroll:true})
+}
+$('#surface').onchange=e=>{
+  const i=Number(block.dataset.lot), k=layer.selectedIndex
+  if(locked(i)||!advanced.active)return
+  const next=plan.slice()
+  next[i]=plan[i].slice()
+  next[i][k]=plan[i][k].slice(0,5)
+  if(e.target.selectedIndex) next[i][k].push(e.target.selectedIndex)
+  apply(next)
 }
 $('#dismiss').onclick=cancel
 document.addEventListener('pointerdown',e=>{
@@ -326,8 +347,8 @@ block.onclick=e=>{
   cancel()
   if(action==='copy'){mode='single';choose(id,r,s,x,z);return}
   if(locked(i)) return
-  if(action==='rotate') lot[k]=[id,(r+1)%4,s,x,z]
-  if(action==='adjust') lot[k]=[id,r,...settings().slice(2)]
+  if(action==='rotate') lot[k]=[id,(r+1)%4,s,x,z,...lot[k].slice(5)]
+  if(action==='adjust') lot[k]=[id,r,...settings().slice(2,5),...lot[k].slice(5)]
   if(action==='replace') lot[k]=settings()
   if(action==='erase') lot.splice(k,1)
   next[i]=action==='clear'||!lot.length?base(grass):lot
@@ -477,6 +498,7 @@ $('#style').onchange = async ()=>{
     const old = assets
     const cache={}
     await loadSet(plan,style(),cache)
+    advanced.reset()
     assets=cache
     plan.forEach((lot,i)=>paint(city.children[i],lot))
     actors.forEach((actor,i)=>{
@@ -488,7 +510,9 @@ $('#style').onchange = async ()=>{
     bindWheels()
     Object.values(old).forEach(({root})=>release(root))
     currentStyle = style()
-    history.replaceState(null,'',location.pathname+'?estilo='+style()+location.hash)
+    const url=new URL(location.href)
+    url.searchParams.set('estilo',style())
+    history.replaceState(null,'',url)
     tool()
   } catch(error){
     console.error(error)
@@ -522,6 +546,7 @@ window.addEventListener('hashchange',()=>location.reload())
 let paused = false, distance = 0, yaw = 0, pitch = .06, drag
 const overview = new T.Vector3()
 $('#walk').onclick = ()=>{
+  advanced.exitCamera()
   walking = !walking
   cancel()
   sync()
@@ -580,6 +605,8 @@ $('#export').onclick = async ()=>{
     console.error(error)
   } finally { busy=false;sync() }
 }
+advanced=studio({scene,camera,controls,renderer,city,actors,sun,grid,preview,frame,
+  orbit(){mode='orbit';cancel()},editing:{walking:()=>walking,restoreTool(){mode='single';cancel()}}})
 let elapsed = 0, last = performance.now(), hour = 14
 $('#hour').oninput = ()=>{hour=Number($('#hour').value);$('#cycle').checked=false}
 renderer.setAnimationLoop(now=>{
@@ -610,6 +637,8 @@ renderer.setAnimationLoop(now=>{
     obj.stride?.(elapsed*7+offset*13)
   }
   if(walking) stroll(dt)
-  if(currentStyle!=='low') water.update(city,elapsed,.15+.85*light)
+  const rain=advanced.tick(dt,elapsed,light,sky)
+  if(currentStyle!=='low') water.update(city,elapsed,.15+.85*light,rain,!advanced.active||$('#reflection').value!=='0')
+  advanced.captureIfRequested()
   renderer.render(scene,camera)
 })

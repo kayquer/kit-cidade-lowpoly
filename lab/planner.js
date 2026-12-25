@@ -44,7 +44,7 @@ export function connect(plan,changed){
       for(let turn=0;turn<4;turn++){
         if((((bits<<turn)|(bits>>(4-turn)))&15)!==mask) continue
         const keep=shape==='reta' && plan[i][0][0].endsWith('faixa_pedestre')
-        plan[i]=[[keep?plan[i][0][0]:'ruas/asfalto_'+shape,turn,100,0,0],...plan[i].slice(1)]
+        plan[i]=[[keep?plan[i][0][0]:'ruas/asfalto_'+shape,turn,100,0,0,...plan[i][0].slice(5)],...plan[i].slice(1)]
         break
       }
     }
@@ -82,10 +82,10 @@ export function parse(data,initial,free,palette){
     const lot=[]
     for(const token of row.split('~')){
       const values=token.split('.')
-      if(lot.length>=6||values.length!==5||values.some(s=>!/^-?[a-z0-9]{1,3}$/.test(s))) return
-      const [k,r,s,x,z]=values.map(v=>parseInt(v,36))
-      if(!ids[k]||r<0||r>3||s<25||s>150||Math.abs(x)>90||Math.abs(z)>90) return
-      lot.push([ids[k],r,s,x,z])
+      if(lot.length>=6||![5,6].includes(values.length)||values.some(s=>!/^-?[a-z0-9]{1,3}$/.test(s))) return
+      const [k,r,s,x,z,finish=0]=values.map(v=>parseInt(v,36))
+      if(finish<0||finish>4||!ids[k]||r<0||r>3||s<25||s>150||Math.abs(x)>90||Math.abs(z)>90) return
+      lot.push(finish?[ids[k],r,s,x,z,finish]:[ids[k],r,s,x,z])
     }
     plan[i]=lot
   }

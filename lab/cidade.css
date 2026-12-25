@@ -79,3 +79,28 @@ strong{font-size:17px}
   #edit label:has(#lock){grid-column:span 2}
   #edit #hint{font-size:11px}
 }
+
+#studio[aria-pressed=true],#shoot,#png{background:#dafa99;color:#173936;border-color:#b6d881}
+#studioPanel,#panelToggle,#restoreUI{position:absolute;z-index:3;right:12px;top:12px}
+#studioPanel,#photo{background:#fcfffbf7;border:1px solid #bdcec9;padding:14px;border-radius:14px;box-shadow:0 8px 32px #102f3652;color:#173936;font-size:13px}
+#studioPanel{width:min(310px,95%);max-height:calc(100% - 24px)}
+#studioPanel label,#studioPanel>div,#photo div{display:flex;align-items:center;gap:6px;margin:7px 0;justify-content:space-between}
+#studioPanel input[type=range]{flex:1;min-width:0;max-width:132px}
+#studioPanel output{min-width:35px;text-align:right}
+#studioPanel label:has(#oil){justify-content:flex-start}
+#studioPanel p{line-height:1.4;color:#395f58}
+#disableStudio{width:100%;margin-top:8px}
+#surfaceLabel{display:flex;align-items:center;justify-content:space-between;font-size:12px}
+#photo::backdrop{background:#081a27cd}
+#photo img{display:block;max-width:85vw;max-height:75dvh}
+#png{padding:8px;border-radius:8px;white-space:nowrap}
+body.clean header,body.clean aside,body.clean .bar,body.clean #panelToggle,body.clean #studioPanel{display:none}
+body.clean main{display:block;height:100dvh}
+#restoreUI{opacity:.65}
+@media(min-width:1100px){
+ #stage:has(#studioPanel:not([hidden])) .bar{right:334px}
+}
+@media(max-width:1099px){
+ #stage:has(#studioPanel:not([hidden])) .bar{visibility:hidden}
+}
+@media(max-width:760px){#brand{display:none}#studio{padding:5px}}

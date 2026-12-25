@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="/kit-cidade-lowpoly/lab/style.css">
 <script type="importmap">{"imports":{"three":"/kit-cidade-lowpoly/three/build/three.module.js","three/addons/":"/kit-cidade-lowpoly/three/examples/jsm/"}}</script>
 <link rel="stylesheet" href="/kit-cidade-lowpoly/lab/cidade.css">
-<header><strong>▦ Cidade BR</strong> Estúdio urbano <a href="/kit-cidade-lowpoly/">Catálogo 3D</a></header>
+<header><strong>▦ Cidade BR</strong> <b id="brand">Estúdio urbano</b> <button id="studio" aria-pressed="false">Ray tracing</button> <a href="/kit-cidade-lowpoly/">Catálogo 3D</a></header>
 <main>
 <aside>
 <b>Biblioteca <output id="total"></output></b>
@@ -26,9 +26,32 @@
 <nav aria-label="Peças"></nav>
 </aside>
 <div id="stage">
+<button id="panelToggle" hidden>Ambiente e foto</button>
+<section id="studioPanel" hidden aria-label="Ambiente e foto">
+<div><b>Ambiente e foto</b><button id="fold" aria-label="Recolher">×</button></div>
+<label>Clima <select id="weather"><option value="sun">Ensolarado</option><option value="cloud">Nublado</option><option value="rain">Chuva</option><option value="after" selected>Pós-chuva</option><option value="manual">Manual</option></select></label>
+<label>Chuva <input type="range" id="intensity" value="65"><output></output></label>
+<label>Umidade <input type="range" id="humidity" value="88"><output></output></label>
+<label>Extensão das poças <input type="range" id="pools" value="87"><output></output></label>
+<label>Quantidade <input type="range" id="frequency" value="38"><output></output></label>
+<label>Rugosidade <input type="range" id="rough" value="17" min="4" max="95"><output></output></label>
+<details id="finishes"><summary>Rugosidade por material</summary></details>
+<label><input id="oil" type="checkbox" checked> Óleo no asfalto</label>
+<label>Reflexos <select id="reflection"><option value="0">Desligados</option><option value="1">Econômicos</option><option value="2" selected>Ray tracing na foto</option></select></label>
+<label>Resolução <input id="quality" type="range" min="25" max="100" step="5" value="75"><output></output></label>
+<label>Câmera <select id="view"><option value="edit">Editor</option><option value="air">Aérea</option><option value="street">Rua</option><option value="free">Livre · WASD</option><option value="cinema">Cinematográfica</option></select></label>
+<p id="viewTip">H oculta os painéis. Botão direito ajusta o acabamento.</p>
+<div><button id="clean">Ocultar painéis</button><button id="shoot">Renderizar foto</button></div>
+<output id="report" role="status"></output>
+<button id="disableStudio">Desativar modo avançado</button>
+</section>
+<button id="restoreUI" hidden>Voltar · H</button>
+<dialog id="photo"><img id="result" alt="Foto do bairro"><div><output id="stats"></output><a id="png" download="cidade-br.png">Baixar PNG</a><button id="back">Voltar</button></div></dialog>
 <div id="block" role="dialog" aria-label="Opções do lote" hidden>
 <div><b id="lotName"></b><button id="dismiss" aria-label="Fechar">×</button></div>
 <select id="layer" aria-label="Camada do lote"></select>
+<label id="surfaceLabel" hidden>Acabamento da camada
+<select id="surface"><option>Original</option><option>Fosco</option><option>Espelhado</option><option>Cromado</option><option>Verniz</option></select></label>
 <button data-action="copy">Copiar peça e ajustes</button>
 <button data-action="rotate">Girar 90°</button>
 <button data-action="adjust">Aplicar escala e posição atuais</button>
